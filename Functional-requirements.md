@@ -2,7 +2,7 @@ Functional requirements of the system are here.
 
 Functional requirements of random person (By: Andre): 
 * Can see reservations
-* Can sign up
+* Can sign up, but have to be appoved by Admin
 
 Functional requirements of users (By: Andre):
 + Can sign in. 
