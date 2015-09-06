@@ -1,10 +1,10 @@
 Functional requirements of the system are here. 
 
-Functional requirements of random person (By: Andre): 
+Functional requirements of guest and unverified user (By: Andre): 
 * Can see reservations
 * Can sign up, but have to be appoved by Admin
 
-Functional requirements of users (By: Andre):
+Functional requirements of verified users (By: Andre):
 + Can sign in. 
 + Can view their profile, reservations and money balance
 + Can edit their profile
