@@ -18,7 +18,7 @@ Functional requirements of verified users (By: Andre):
 + Can look up reservation history and upcoming reservations.
 + (Can open the gate at the specific field where reservations were made)
 
-Functional requirements of administrators (By: Annika):
+Functional requirements of administrators (By: Annika):  
 1. Reservations
   + Admin can add a new reservation for himself/herself.
   + Admin can add a new reservation for other users.  
