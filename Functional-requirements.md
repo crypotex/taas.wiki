@@ -20,12 +20,12 @@ Functional requirements of verified users (By: Andre):
 
 Functional requirements of administrators (By: Annika):  
 1. Reservations
-  + Admin can add a new reservation for himself/herself.
-  + Admin can add a new reservation for other users.  
++ Admin can add a new reservation for himself/herself.
++ Admin can add a new reservation for other users.  
   + Admin can modify his/hers reservation. 
   + Admin can modify other users’ reservations. 
   + Admin can delete his/hers reservations. 
-  + Admin can delete other users’ reservations.
+  + Admin can delete other users’ reservations.  
 2. Users
   + Admin can verify new users (if they have the gate thing (nööp?))
   + Admin can add money to other users’ balance (e.g if they have paid him/her in cash)
