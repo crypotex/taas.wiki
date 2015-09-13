@@ -18,3 +18,24 @@ Functional requirements of verified users (By: Andre):
 + Can look up reservation history and upcoming reservations.
 + (Can open the gate at the specific field where reservations were made)
 
+Functional requirements of administrators (By: Annika):
+1 Reservations
++ Admin can add a new reservation for himself/herself.
++ Admin can add a new reservation for other users.  
++ Admin can modify his/hers reservation. 
++ Admin can modify other users’ reservations. 
++ Admin can delete his/hers reservations. 
++ Admin can delete other users’ reservations.
+2 Users
++ Admin can verify new users (if they have the gate thing (nööp?))
++ Admin can add money to other users’ balance (e.g if they have paid him/her in cash)
++ Admin can delete users (Kas teeme selle ka?)
+3 History
++ Admin can see the history of all reservations made by users and how they paid (e.g with banklink, with balance etc.)
++ Admin can see the history of his/hers reservations.
++ Admin can see the transaction history for himself/herself. 
+4 Profile
++ Admin can view his/hers profile. 
++ Admin can modify his/hers profile. 
++ Admin can view his/hers money balance. 
++ Admin can add money to his/hers balance with banklink. 
