@@ -1,4 +1,22 @@
 ### System's non-functional requirements
+
+#### Architecture
+  + TAAS architecture where possible should use open-source components.
+  + TAAS should be designed to support extensibility for future development.
+  + TAAS should support multiple human languages.
+  + TAAS database should be SQLite.
+  + TAAS back end logic should be written with Django Web Framework technology.
+  + TAAS front end logic should be written with AngularJS.
+
+#### Usability
+  + Error messages produced by the TAAS must be meaningful.
+  + TAAS interface should support Estonian, English and Russian languages.
+  + TAAS should run on multiple latest browsers (IE9+, Firefox 26+, Chrome 30+).
+  + TAAS should run on mobile device default browsers.
+  + TAAS content and GUI in mobile version should adapt according to the mobile device screen.
+  + TAAS mobile version should keep similar look-and-feel and structure of web application.
+
+
   + System shall handle up to 1000 users.  
   + System shall handle up to 5 transactions per second.  
   + System shall handle up to 50 concurrent users.  
