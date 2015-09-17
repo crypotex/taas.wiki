@@ -1,9 +1,9 @@
 ## Roles in project  
 
-+ Andre Tättar: team leader, back-end developer, testing, system administration
-+ Annika Laumets: front-end developer, QA tester, wiki management
-+ Dmitri Tšumak: back-end developer, system administration
-+ Viktoria Plemakova: front-end developer, designer, wiki management
++ Andre Tättar: team leader, back-end developer, testing, system administrator
++ Annika Laumets: front-end developer, QA tester, wiki manager
++ Dmitri Tšumak: back-end developer, system administrator
++ Viktoria Plemakova: front-end developer, designer, wiki manager
 
 ## Communication means 
 
