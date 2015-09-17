@@ -17,7 +17,7 @@
 | VU-7 | Verified user shall be able to see history of the his reservations. | High |
 | VU-8 | Verified user shall be able to see his current reservations. | High |
 | VU-9 | Verified user shall be able to make reservations. | High |
-| VU-10 | Verified user shall be able to change reservation before payment. | High 1
+| VU-10 | Verified user shall be able to change reservation before payment. | High |
 | VU-12 | Verified user shall be able to change reservation any time after payment but not after the time stated in the reservation. | High |
 | VU-12 | Verified user shall be able to remove reservation before payment. | High |
 | VU-13 | Verified user shall be able to remove reservation after payment but 24 hours due to the time stated in the reservation. | High |
