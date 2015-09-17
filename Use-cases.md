@@ -40,25 +40,32 @@
 
 ## Use Case 2
  + **Name**    
-  
+ Cancelling a reservation.  
  
  + **Description**  
-
+ The user cancels the reservation.  
 
  + **Actor(s)**  
-
+ Verified user.
 
  + **Preconditions**  
- 
+   + The user is logged in.  
+   + The user is at the upcoming reservations page. 
+   + The user has a reservation. 
+   + There is more than 24 hours before the time stated in the reservation. 
  
  + **Postconditions** 
- 
+   + The reservation has been cancelled. 
+   + The sum of the money of the reservation has been added to the account balance. 
+   + The timeslot from the reservation is available in the booking calendar once again. 
  
  + **Ideal scenario**  
- 
-
- + **Alternative scenarios**  
- 
+   + The user selects the reservation he wants to cancel.  
+   + The user clicks the cancel button.  
+   + The system asks the user to confirm the cancellation.  
+   + The user selects "Yes".  
+   + The reservation is cancelled and the money is added to the user's account balance.  
+   + The upcoming reservations page is refreshed and the cancelled reservation is not displayed anymore. 
 
  + **Exceptions**  
- 
+   + 
