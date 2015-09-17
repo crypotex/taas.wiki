@@ -45,4 +45,5 @@
 | AU-8 | Admin user shall be able to view all the reservations. | High |
 | AU-9 | Admin user shall be able to modify all the reservations. | High |
 | AU-10 | Admin user shall be able to remove all the reservations. | High |
-| AU-11 | Admin user shall be able to perform verified and unverified users' operations. | High |
+| AU-11 | Admin user shall be able to view a combined report of every month's reservations. | Low |
+| AU-12 | Admin user shall be able to perform verified and unverified users' operations. | High |
