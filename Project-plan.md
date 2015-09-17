@@ -29,6 +29,12 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
   We will gather feedback during the face-to-face meetings with the customer.
 
 **What is the definition of DONE on a task?**  
+The task is done when  
++ code for the task is written
++ functionality documented
++ tested
++ pull request done 
++ the issue is closed in the issue tracker
 
 ## Scope  
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
