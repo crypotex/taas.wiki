@@ -7,6 +7,9 @@
   + TAAS database should be SQLite.
   + TAAS back end logic should be written with Django Web Framework technology.
   + TAAS front end logic should be written with AngularJS.
+  + During TAAS development test-driven development process must be used.
+  + During TAAS development document-driven development process must be used.
+  + System should make automatic backups and stores them to the specified place.
 
 #### Usability
   + Error messages produced by the TAAS must be meaningful.
@@ -15,18 +18,24 @@
   + TAAS should run on mobile device default browsers.
   + TAAS content and GUI in mobile version should adapt according to the mobile device screen.
   + TAAS mobile version should keep similar look-and-feel and structure of web application.
+  + Gate system shall work offline and if connection is lost, then reservations from last synchronization are authorized to get in.
+
+#### Accessibility
+  + TAAS should conform to Level AA of Web Content Accessibility Guidelines (WCAG) 2.0.
+
+#### Performance
+ + TAAS should handle up to 100 users working simultaneously.
+ + TAAS should load page not longer than with 3 seconds.
+ + TAAS downtime should be not more than 30 minutes per week.
+ + Gate system and service shall be able to synchronize every 10 minutes.
 
 
-  + System shall handle up to 1000 users.  
-  + System shall handle up to 5 transactions per second.  
-  + System shall handle up to 50 concurrent users.  
-  + Gate system shall work offline and if connection is lost, then reservations from last sync are authorized to get in.  
-  + Application front-end shall be accessed with mobile phone browsers in a way that is easy and usable.
-  + System shall have uptime of more than 95%.  
-  + 99% of time different views of the application shall not take more than 5 seconds. 
-  + Application and system must be able to be hosted for less than 10 euro.  
-  + Supports following browsers: Google Chrome, Microsoft Edge, Mozilla Firefox, Opera
-  + Gate system and service shall be able to synchronize every 10 minutes.
-  + If syncronization fails, gate will let in everyone with magnetic button or by pin.
-  + System is easy to understand that it needs no manual for user and users learn the application in less than 15 minutes. 
-  + System makes automatic backups and stores them to specified place.
+#### Security
+ + TAAS should validate all input data for correctness.
+ + TAAS should enforce data confidentiality: users should be able to view only the information they have access to.
+ + TAAS should maintain logs for important operations like login, create, update and delete.
+ + TAAS should maintain logs for payments, gate logins.
+ + TAAS should support and use SSL and HTTPS protocols.
+ + All user connections to TAAS should use SSL.
+ + Users should access functionality and data only according to their roles.
+ + If gate synchronization with server fails more than for 2 hours, gate will let in everyone with magnetic button or by pin.
