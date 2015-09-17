@@ -9,3 +9,5 @@ System non-functional requirements
   + Application frontend can be accessed with mobile phone browsers in a way that is easy
   + System should have uptime of more than 99%. 
   + 99 % of time different view of the application should not take more than 5 seconds. 
+  + Application and System must be able to be hosted for less than 10 euro.
+  + 
