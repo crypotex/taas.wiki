@@ -66,7 +66,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 
 3. **History**
 
-   **AU-12** Admin user shall be able to view a combined report of every month's reservations. 
+   **AU-12** Admin user shall be able to view a combined report of every month's reservations.  
    **AU-13** Admin user shall be able to view and archive gate log. 
 
 4. **Reservations**
