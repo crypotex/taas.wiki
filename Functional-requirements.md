@@ -30,7 +30,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 4. **Reservations**
 
    **VU-8** Verified user shall be able to see his current reservations.  
-   **VU-9** Verified user shall be able to make reservations.  
+   **VU-9** Verified user shall be able to make reservations at given timeslots.  
    **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 15 minutes before the time stated in the reservation.  
    **VU-11** Verified user shall be able to remove reservation before payment and after payment but not 24 hours before the time stated in the reservation.  
    **VU-12** Verified user shall be able choose between different payment options while doing reservation (i.e. via bank link or account balance).  
