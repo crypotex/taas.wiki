@@ -1,6 +1,6 @@
 ## Roles in project  
 
-+ Andre Tättar: team leader, back-end developer, testing, system administrator
++ Andre Tättar: team leader, back-end developer, tester, system administrator
 + Annika Laumets: front-end developer, QA tester, wiki manager
 + Dmitri Tšumak: back-end developer, system administrator
 + Viktoria Plemakova: front-end developer, designer, wiki manager
