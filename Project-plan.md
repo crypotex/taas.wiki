@@ -26,7 +26,7 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
 **When do you consider something ready to be published to the customer for review?**
    
 **How do we gather feedback from the customer and/or end users?**  
-  We will gather feedback during the face-to-face meetings with the customer and email conversation.
+  We will gather feedback during the face-to-face meetings with the customer and email conversations.
 
 **What is the definition of DONE on a task?**  
 The task is done when
