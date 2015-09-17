@@ -23,7 +23,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 3. **History**
 
    **VU-6** Verified user shall be able to see history of the his reservations.  
-   **VU-7** Verified user shall be able to see money balance transaction history.  
+   **VU-7*** Verified user shall be able to see money balance transaction history.  
 
 4. **Reservations**
 
