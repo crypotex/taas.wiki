@@ -62,22 +62,25 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
    **AU-8** Admin user shall be able to modify amount of the money on the users’ balance.  
    **AU-9** Admin user shall be able to reset user's passwords.  
    **AU-10** Admin user shall be able to reactivate user's account.  
-   **AU-11** Admin user shall be able to add a gate PIN to users.
 
 3. **History**
 
-   **AU-12** Admin user shall be able to view a combined report of every month's reservations.  
-   **AU-13** Admin user shall be able to view and archive gate log. 
+   **AU-11** Admin user shall be able to view a combined report of every month's reservations.  
+   **AU-12** Admin user shall be able to view and archive gate log. 
 
 4. **Reservations**
 
-   **AU-14** Admin user shall be able to view all the reservations.  
-   **AU-15** Admin user shall be able to add a new reservation for other users.  
-   **AU-16** Admin user shall be able to modify all the reservations.  
-   **AU-17** Admin user shall be able to remove all the reservations.  
+   **AU-13** Admin user shall be able to view all the reservations.  
+   **AU-14** Admin user shall be able to add a new reservation for other users.  
+   **AU-15** Admin user shall be able to modify all the reservations.  
+   **AU-16** Admin user shall be able to remove all the reservations.  
 
-### Gate System
+#### Gate System
 
    **GS-1** System shall authorize a person by PIN/magnetic button.  
    **GS-2** System shall be able to keep a log (i.e. gate opening and closing, authorizations).  
    **GS-3** System shall always allow administrator through the gate.
+
+#### System
+
+   **S-1** System shall add a gate PIN to users automatically after users' verification.
