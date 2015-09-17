@@ -4,7 +4,7 @@ You have understood each team member roles and assigned responsibilities.
 #### Communication means
 
 **Team**  
-We agreed on using [Fleep](fleep.io) to communicate on regular basis and will meet up once a week to discuss project matters.
+We agreed on using [fleep.io Fleep] to communicate on regular basis and will meet up once a week to discuss project matters.
 
 **Client**  
 As we have two contacts of whom one is regularly in Liivi 2, we are able to meet up with him once a week if needed and arrange meetings with other contact through him. Also, we will use e-mail to specify certain questions that might come up.
