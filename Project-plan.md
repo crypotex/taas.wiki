@@ -1,10 +1,15 @@
-**Roles in project.**  
+#### Roles in project  
 You have understood each team member roles and assigned responsibilities.
 
-**Communication means.**  
-You have agreed both among yourselves and with the customer how and when and via which channels you are going to communicate.
+#### Communication means
 
-**Work process.**  
+**Team**  
+We agreed on using [Fleep](fleep.io) to communicate on regular basis and will meet up once a week to discuss project matters.
+
+**Client**  
+As we have two contacts of whom one is regularly in Liivi 2, we are able to meet up with him once a week if needed and arrange meetings with other contact through him. Also, we will use e-mail to specify certain questions that might come up.
+
+#### Work process 
 You have understood how you are going to work together and have explained this to me. I understand at minimum: 
 + How and using what materials the customer is going to understand what you are going to build  
 + How do you determine that the customer is accepting your solution proposal  
@@ -13,7 +18,7 @@ You have understood how you are going to work together and have explained this t
 + How do you gather feedback from the customer and/or end users.  
 + What is the definition of DONE on a task
 
-**Scope.**  
+#### Scope  
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
 + At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.  
 + The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours).
