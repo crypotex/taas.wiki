@@ -51,8 +51,8 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
  
 1. **Authentication**  
 
-   **AU-1** Admin user shall be able to sign in.  
-   **AU-2** Admin user shall be able to sign out. 
+   **AU-1** Admin user shall be able to sign in to the admin page.  
+   **AU-2** Admin user shall be able to sign out of the admin page. 
 
 2. **Users**
 
