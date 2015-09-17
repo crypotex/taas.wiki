@@ -39,3 +39,9 @@ Functional requirements of administrators (By: Annika):
   + Admin can modify his/hers profile. 
   + Admin can view his/hers money balance. 
   + Admin can add money to his/hers balance with banklink. 
+
++ Gate System requirements
+  + Authorize a person by pin inserted or by magnetic button and keep a log of all authorizations, also verify that the user has valid reservation. 
+  + Keep a log of gate closing/leaving.
+  + Always allow administrator through gate.
+  + Allow archiving and viewing gate log.
