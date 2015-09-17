@@ -10,4 +10,4 @@
   + Supports following browsers: Google Chrome, Microsoft Edge, Mozilla Firefox, Opera
   + Gate system and service shall be able to synchronize every 10 minutes.  
   + System is easy to understand that it needs no manual for user and users learn the application in less than 15 minutes. 
-  + System makes automatic backups and stores them to specifiend place.
+  + System makes automatic backups and stores them to specified place.
