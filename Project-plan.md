@@ -16,17 +16,17 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
 ## Work process 
  
 **How and using what materials the customer is going to understand what we are going to build?**  
-   We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings.
+   We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings. We will also have configured server with deployed application, where customer will be able to see current project development state.
 
 **How do we determine that the customer is accepting our solution proposal?**  
    We will determine whether the customer accepts our solution proposal during meetings and via e-mail conversations. We will propose our ideas and solutions to get customer's feedback on the progress.
 
 **How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)?**
  
-**When do you consider something ready to be published to the customer for review**
+**When do you consider something ready to be published to the customer for review?**
    
 **How do we gather feedback from the customer and/or end users?**  
-  We will gather feedback during the face-to-face meetings with the customer and email.
+  We will gather feedback during the face-to-face meetings with the customer and email conversation.
 
 **What is the definition of DONE on a task?**  
 The task is done when
@@ -38,9 +38,9 @@ The task is done when
 + label "Done" is assigned to the issue.
 
 The task is verified when
-+ Verifier approves written code.
-+ Verifier accepts pull request.
-+ Verifier closes the issue.
++ Reviewer approves written code.
++ Reviewer accepts pull request.
++ Rewiewer closes the issue.
 
 ## Scope  
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
