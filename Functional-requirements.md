@@ -45,3 +45,4 @@ Gate System requirements
   + Keep a log of gate closing/leaving.
   + Always allow administrator through gate.
   + Allow archiving and viewing gate log.
+  + Admin can add authorized keys and pins. 
