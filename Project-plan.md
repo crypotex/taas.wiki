@@ -19,10 +19,14 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
    We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings.
 
 **How do we determine that the customer is accepting our solution proposal?**  
-   
+   We will determine whether the customer accepts our solution proposal during meetings and via e-mail conversations. We will propose our ideas and solutions to get customer's feedback on the progress.
+
 How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)  
-**When do you consider something ready to be published to the customer for review**   
-**How do you gather feedback from the customer and/or end users.**  
+**When do you consider something ready to be published to the customer for review**
+   
+**How do we gather feedback from the customer and/or end users?**  
+  We will gather feedback during the face-to-face meetings with the customer.
+
 **What is the definition of DONE on a task**  
 
 ## Scope  
