@@ -14,13 +14,16 @@ We agreed on using [Fleep](https://fleep.io) to communicate on regular basis and
 As we have two contacts of whom one is regularly in Liivi 2, we are able to meet up with him once a week if needed and arrange meetings with other contact through him. Also, we will use e-mail to specify certain questions that might come up.
 
 ## Work process 
-You have understood how you are going to work together and have explained this to me. I understand at minimum: 
-+ How and using what materials the customer is going to understand what you are going to build  
-+ How do you determine that the customer is accepting your solution proposal  
-+ How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)  
-+ When do you consider something ready to be published to the customer for review  
-+ How do you gather feedback from the customer and/or end users.  
-+ What is the definition of DONE on a task
+ 
+**How and using what materials the customer is going to understand what we are going to build?**  
+   We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings.
+
+**How do we determine that the customer is accepting our solution proposal?**  
+   
+How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)  
+**When do you consider something ready to be published to the customer for review**   
+**How do you gather feedback from the customer and/or end users.**  
+**What is the definition of DONE on a task**  
 
 ## Scope  
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
