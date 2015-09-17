@@ -18,7 +18,7 @@
 | VU-8 | Verified user shall be able to see his current reservations. | High |
 | VU-9 | Verified user shall be able to make reservations. | High |
 | VU-10 | Verified user shall be able to change reservation before payment. | High |
-| VU-12 | Verified user shall be able to change reservation any time after payment but not after the time stated in the reservation. | High |
+| VU-11 | Verified user shall be able to change reservation any time after payment but not after the time stated in the reservation. | High |
 | VU-12 | Verified user shall be able to remove reservation before payment. | High |
 | VU-13 | Verified user shall be able to remove reservation after payment but 24 hours due to the time stated in the reservation. | High |
 | VU-14 | Verified user shall be able to pay for the reservation by bank link system. | High |
@@ -27,7 +27,7 @@
 | VU-17 | Verified user shall be able to add money to his account balance. | High |
 | VU-18* | If verified user made payment for the reservation with account balance and amount of the transaction money is bigger than the bill, then surplus should be added to the account balance. | Medium |
 | VU-19* | Verified user shall receive email notification about successful payment. | Medium |
-| VU-20* | Verified user shall be able choose between different payment options while doing reservation. | High |  
+| VU-20 | Verified user shall be able choose between different payment options while doing reservation. | High |  
 | VU-21 | Verified user shall be able to open the gate at the specific field where reservations were made. | Low |
 | VU-22 | Verified user shall be able to perform unverified user's operations. | High |
 
