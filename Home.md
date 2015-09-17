@@ -6,6 +6,7 @@
 + [Project plan](https://github.com/crypotex/taas/wiki/Project-plan)
 + [Use cases](https://github.com/crypotex/taas/wiki/Use-cases)
 + [Issue tracker](https://github.com/crypotex/taas/issues)
++ [Fleep](https://fleep.io)
 
 #### Iteration 2
 
