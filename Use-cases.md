@@ -1,6 +1,6 @@
 ## Use Case 1
  + Name  
- Making a reservation with a account balance. 
+ Making a reservation with account balance. 
  
  + Description  
  Verified user makes a reservation for selected timeslot(s) and ground(s).   
