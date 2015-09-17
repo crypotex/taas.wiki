@@ -1,32 +1,33 @@
 ## Use Case 1
  + Name  
-  The name of the use case. The name should be based on the interaction described by the use case. ''Example:'' Signing in to an application.  
+ Making a reservation with a account balance. 
  
  + Description  
- A brief, high-level description of the use case from beginning to end. ''Example:'' A user inputs their credentials and signs in to an application.  
+ Verified user makes a reservation for selected timeslot(s) and ground(s).   
  
  + Actor(s)  
- A list of the roles or user classes that will participate in the use case. ''Example:'' * A user who has previously obtained credentials for signing in to the application.  
+ Verified user.  
  
  + Preconditions  
- A list of conditions that must be true before the use case is started. When a condition is linked to a use case, specify the use case. ''Example:''
-* The user has credentials for signing in to the application.
-* The user is at the sign-in page.
-* The focus is on the page; none of the sign-in form fields are highlighted.  
+   + The user has logged in. 
+   + The user is at the front page with the booking calendar. 
+   + There are available timeslots. 
+   + The user has enough money on the account balance. 
  
- + Postconditions (Success criteria)  
- A list of conditions that will be true after the use case has concluded. ''Example:''
-* The user is signed-in to the application.
-* A session is active on the application server.
-* The user is at the application home screen.  
+ + Postconditions (Success criteria) 
+   + The user has a reservation for selected timeslot(s). 
+   + The user is at the front page with the booking calendar.
+   + There is a reserved timeslot(s) for the user in the booking calendar.   
  
  + Ideal scenario  
- A list of the steps to complete the use case, under ideal circumstances. Each step should describe the user actions and system responses. When a step is described by another use case, reference that use case. 
+   1. The user selects one or more available timeslots from the booking calendar.  
+   2. The user presses the button to continue to the confirmation page of the selected timeslot(s).  
+   3. The user confirms the information and selects the payment method "Account balance". 
+   4. The sum of payment is deducted from the account balance.     
+   5. The user is redirected back to the front page with the booking calendar.  
 
  + Alternative scenarios  
- A list of alternatives to the expected scenario. ''Example:''
-* User uses a mouse to change the focus between the form elements.
-* User uses touch to change the focus between the form elements and a touch keyboard to input the username and password. 
+   +  
 
  + Exceptions  
  A list of exceptions or errors that can occur during the use case. Each exception should describe the user actions that lead to the exception and the system responses. ''Example:''
