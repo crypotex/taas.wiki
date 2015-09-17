@@ -11,3 +11,4 @@ System non-functional requirements
   + 99 % of time different view of the application should not take more than 5 seconds. 
   + Application and System must be able to be hosted for less than 10 euro
   + Supports browsers : chrome, edge, firefox, opera
+  + Gate system and service should be able to synchronize every 15 minutes. 
