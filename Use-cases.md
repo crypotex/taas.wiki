@@ -1,0 +1,1 @@
+At least two of the functional requirements are detailed in the selected format (use case, specification,wireframes, ...). 
