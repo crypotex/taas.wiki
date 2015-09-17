@@ -1,48 +1,83 @@
-Functional requirements of the system are here. 
+#### Why the system will be built and for whom it is useful?
 
-Functional requirements of guest and unverified user (By: Andre): 
-* Can see reservations
-* Can sign up, but have to be appoved by Admin
+The system will be built for Tartu Agility Arendusselts, which is a non-governmental organization that allows dog owners to use dog agility training grounds. Right now, the users have to send an e-mail to the administrator to book a time. All of the reservations are then added to the Google spreadsheet manually. It means that the admin does all the tedious work. The system would save admin's time and would also be much easier to use for the customers.
 
-Functional requirements of verified users (By: Andre):
-+ Can sign in. 
-+ Can view their profile, reservations and money balance
-+ Can edit their profile
-+ Can make reservations and specify different fields and areas on the field
-+ Can edit a reservation (have to check this, maybe only if 24 h before)
-+ Can remove reservation (some amount of money will be given back?)
-+ Can add money to their balance
-+ Can pay for reservation and if given money is bigger than bill, then surplus will be added to balance
-+ Can choose between different payment options while doing reservation (banklink, bank transaction, from balance)
-+ Can look up transaction history
-+ Can look up reservation history and upcoming reservations.
-+ (Can open the gate at the specific field where reservations were made)
+#### Unverified user
+**UU-1** Unverified user shall be able to sign up.  
+**UU-2** After user creation request verification by admin user, unverified user shall receive email notification.  
+**UU-3** Unverified user shall be able to see reservations for the dog agility training ground.
 
-Functional requirements of administrators (By: Annika):  
-+ Reservations
-  + Admin can add a new reservation for himself/herself.
-  + Admin can add a new reservation for other users.  
-  + Admin can modify his/hers reservation. 
-  + Admin can modify other users’ reservations. 
-  + Admin can delete his/hers reservations. 
-  + Admin can delete other users’ reservations.  
-+ Users
-  + Admin can verify new users (if they have the gate thing (nööp?))
-  + Admin can add money to other users’ balance (e.g if they have paid him/her in cash)
-  + Admin can delete users (Kas teeme selle ka?)
-+ History
-  + Admin can see the history of all reservations made by users and how they paid (e.g with banklink, with balance etc.)
-  + Admin can see the history of his/hers reservations.
-  + Admin can see the transaction history for himself/herself. 
-+ Profile
-  + Admin can view his/hers profile. 
-  + Admin can modify his/hers profile. 
-  + Admin can view his/hers money balance. 
-  + Admin can add money to his/hers balance with banklink. 
+#### Verified user
 
-Gate System requirements
-  + Authorize a person by pin inserted or by magnetic button and keep a log of all authorizations, also verify that the user has valid reservation. 
-  + Keep a log of gate closing/leaving.
-  + Always allow administrator through gate.
-  + Allow archiving and viewing gate log.
-  + Admin can add authorized keys and pins. 
+1. **Authentication**  
+
+   **VU-1** Verified user shall be able to sign in.  
+   **VU-2** Verified user shall be able to sign out. 
+
+2. **Profile**
+
+   **VU-3** Verified user shall be able to view his profile.  
+   **VU-4** Verified user shall be able to change his profile (i.e. password, email address, mobile number).  
+   **VU-5** Verified user shall be able to close his account.
+
+3. **History**
+
+   **VU-6** Verified user shall be able to see history of the his reservations.  
+   **VU-7** Verified user shall be able to see money balance transaction history.  
+
+4. **Reservations**
+
+   **VU-8** Verified user shall be able to see his current reservations.  
+   **VU-9** Verified user shall be able to make reservations.  
+   **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not after the time stated in the reservation.  
+   **VU-11** Verified user shall be able to remove reservation before payment and after payment but not 24 hours before the time stated in the reservation.  
+   **VU-12** Verified user shall be able choose between different payment options while doing reservation (i.e. via bank link or account balance).  
+   **VU-13** Verified user shall receive email notification about successful payment.
+
+5. **Account balance**
+
+   **VU-14** Verified user shall be able to see his/hers account balance.  
+   **VU-15** Verified user shall be able to add money to his account balance.  
+   **VU-16*** If verified user made payment for the reservation with bank link and amount of the transaction money is bigger than the bill, then surplus should be added to the account balance.  
+
+6. **Other**
+
+   **VU-17** Verified user shall be able to open the gate at the specific field where reservations were made.  
+   **VU-18** Verified user shall be able to perform unverified user's operations.  
+
+#### Admin user
+ 
+1. **Authentication**  
+
+   **AU-1** Admin user shall be able to sign in.  
+   **AU-2** Admin user shall be able to sign out. 
+
+2. **Users**
+
+   **AU-3** Admin user shall be able to receive email notifications about new unverified users.  
+   **AU-4** Admin user shall be able to verify new users.  
+   **AU-5** Admin user shall be able delete users.  
+   **AU-6** Admin user shall be able to view profiles of the users.  
+   **AU-7** Admin user shall be able to modify profiles of the users.    
+   **AU-8** Admin user shall be able to modify amount of the money on the users’ balance.  
+   **AU-9** Admin user shall be able to reset user's passwords.
+   **AU-10** Admin user shall be able to reactivate user's account.
+   **AU-11** Admin user shall be able to add a gate PIN to users.
+
+3. **History**
+
+   **AU-12** Admin user shall be able to view a combined report of every month's reservations. 
+   **AU-13** Admin user shall be able to view and archive gate log. 
+
+4. **Reservations**
+
+   **AU-14** Admin user shall be able to view all the reservations. 
+   **AU-15** Admin user shall be able to add a new reservation for other users.
+   **AU-16** Admin user shall be able to modify all the reservations.  
+   **AU-17** Admin user shall be able to remove all the reservations.
+
+### Gate System
+
+   **GS-1** System shall authorize a person by PIN/magnetic button.
+   **GS-2** System shall be able to keep a log (i.e. gate opening and closing, authorizations).
+   **GS-3** System shall always allow administrator through the gate.
