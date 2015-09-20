@@ -68,30 +68,20 @@ The labels are: S, M, L, XL.
 9. Implement sending unverified user an email notification after user creation request verification by admin user. 
 10. Implement changing the reservation 15 minutes before the time stated in the reservation. 
 11. Implement removing the reservation 24 hours before the time stated in the reservation.  
-
-
-Need peab vist ka lisama 2. iterationisse, sest Dmitri ütles, et ta teeb need ära. 
--3 Admin user shall be able to receive email notifications about new unverified users.
-AU-4 Admin user shall be able to verify new users.
-AU-5 Admin user shall be able delete users.
-AU-6 Admin user shall be able to view profiles of the users.
-AU-7 Admin user shall be able to modify profiles of the users.
-AU-8 Admin user shall be able to modify amount of the money on the users’ balance.
-AU-9 Admin user shall be able to reset user's passwords.
-AU-10 Admin user shall be able to reactivate user's account.
-AU-11 Admin user shall be able to view a combined report of every month's reservations.
-AU-12 Admin user shall be able to view and archive gate log.
+12. Implement admin user's Users functionality (receiving email notifications about new unverified users, verifying new users, deleting users, viewing profiles of the users, modifying profiles of the users, modifying amount of the money on the users’ balance, resetting user's passwords, reactivating user's account).
 
 
 #### 3. iteration
 1. Implement adding money to user's account balance with banklink. 
 2. Implement paying for the reservation with a banklink. 
-3. 
-VU-13 Verified user shall receive email notification about successful payment.
-VU-17 Verified user shall be able to open the gate at the specific field where reservations were made.
-GS-1 System shall authorize a person by PIN/magnetic button.
-GS-2 System shall be able to keep a log (i.e. gate opening and closing, authorizations).
-GS-3 System shall always allow administrator through the gate.
-S-1 System shall add a gate PIN to users automatically after users' verification.
+3. Implement receiving email notification about successful payment.
+4. Implement adding a gate PIN to users automatically after users' verification.
+5. Implement viewing a combined report of every month's reservations for admin user.
 
-Kas 4. iterationisse tuleb üldse midagi?
+
+#### 4. iteration
+1. Implement opening the gate at the specific field where reservations were made for specific user.
+2. Implement authorizing a person by PIN/magnetic button.
+3. Implement keeping a log (i.e. gate opening and closing, authorizations).
+4. Implement always allowing administrator through the gate.
+5. Implement viewing and archiving gate log for admin user.
