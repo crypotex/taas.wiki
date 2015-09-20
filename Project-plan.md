@@ -46,3 +46,10 @@ The task is verified when
 You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
 + At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.  
 + The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours).
+
+In github issue tracker we have 4 labels for time consumption. 
+The labels are: S, M, L, XL.
+The label S means that the task takes up to 10 hours. 
+The label M means that the task takes from 10 to 20 hours. 
+The label L means that the task takes from 20 to 30 hours. 
+The label XL means that the task takes from 30 to 40 hours.
