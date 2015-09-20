@@ -24,8 +24,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 
 3. **History**
 
-   **VU-6** Verified user shall be able to see history of the his reservations.  
-   **VU-7*** Verified user shall be able to see money balance transaction history.  
+   **VU-6** Verified user shall be able to see history of the his reservations.   
 
 4. **Reservations**
 
@@ -39,8 +38,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 5. **Account balance**
 
    **VU-14** Verified user shall be able to see his/hers account balance.  
-   **VU-15** Verified user shall be able to add money to his account balance.  
-   **VU-16*** If verified user made payment for the reservation with bank link and amount of the transaction money is bigger than the bill, then surplus should be added to the account balance.  
+   **VU-15** Verified user shall be able to add money to his account balance. 
 
 6. **Other**
 
