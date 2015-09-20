@@ -66,6 +66,3 @@
    + The user selects "Yes".  
    + The reservation is cancelled and the money is added to the user's account balance.  
    + The upcoming reservations page is refreshed and the cancelled reservation is not displayed anymore. 
-
- + **Exceptions**  
-   + 
