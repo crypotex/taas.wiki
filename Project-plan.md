@@ -16,7 +16,7 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
 ## Work process 
  
 **How and using what materials the customer is going to understand what we are going to build?**  
-   We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings. We will also have configured server with deployed application, where customer will be able to see current project development state.
+   We will present our ideas on how and using what we will develop the product during meetings with the customer. We will make demo presentations about the product during those meetings. We will also have configured server with deployed application, where customer will be able to see current project development state. Furthermore, our customer can keep up with updates by visiting our code repository and wiki.
 
 **How do we determine that the customer is accepting our solution proposal?**  
    We will determine whether the customer accepts our solution proposal during meetings and via e-mail conversations. We will propose our ideas and solutions to get customer's feedback on the progress.
