@@ -49,7 +49,7 @@ You have created the list of all tasks you currently foresee need to be delivere
 
 In github issue tracker we have 4 labels for time consumption. 
 The labels are: S, M, L, XL.
-+ The label S means that the task takes up to 10 hours. 
-+ The label M means that the task takes from 10 to 20 hours. 
-+ The label L means that the task takes from 20 to 30 hours. 
-+ The label XL means that the task takes from 30 to 40 hours.
++ The label S means that the task takes up to 8 hours. 
++ The label M means that the task takes from 8 to 16 hours. 
++ The label L means that the task takes from 16 to 24 hours. 
++ The label XL means that the task takes from 24 to 40 hours.
