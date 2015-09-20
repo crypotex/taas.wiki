@@ -56,7 +56,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 
    **AU-3** Admin user shall be able to receive email notifications about new unverified users.  
    **AU-4** Admin user shall be able to verify new users.  
-   **AU-5** Admin user shall be able delete users.  
+   **AU-5** Admin user shall be able to delete users.  
    **AU-6** Admin user shall be able to view profiles of the users.  
    **AU-7** Admin user shall be able to modify profiles of the users.    
    **AU-8** Admin user shall be able to modify amount of the money on the users’ balance.  
