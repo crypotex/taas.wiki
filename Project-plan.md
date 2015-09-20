@@ -22,12 +22,11 @@ As we have two contacts of whom one is regularly in Liivi 2, we are able to meet
    We will determine whether the customer accepts our solution proposal during meetings and via e-mail conversations. We will propose our ideas and solutions to get customer's feedback on the progress.
 
 **How are we going to build the accepted solution:**      
-+ who assigns the tasks,
-+ who is going to implement it,
-+ will the tests be written, 
-+ will code be reviewed, 
-+ who is going to verify, 
-+ who is doing the validation
++ Andre will assign the tasks between team members.
++ All of the team will implement the tasks, but the assignee will implement the task assigned to him/her. 
++ The tests will be written by the team. 
++ Code will be reviewed before every iteration deadline. All members of the team will review the code.   
++ All of the team will verify and validate the code. 
  
 **When do you consider something ready to be published to the customer for review?**  
    Something is ready to be published and reviewed whenever we have implemented another important functionality.
@@ -50,11 +49,7 @@ The task is verified when
 + Rewiewer closes the issue.
 
 ## Scope  
-You have created the list of all tasks you currently foresee need to be delivered in order to complete the project. Tasks are planned into iterations or given priorities, assigned to person responsible and contain initial estimation about the amount of work involved. The descriptions of the tasks in the project plan is understandable. 
-+ At least tasks deliverable during the second iterations must be detailed in project plan. Further iterations might not be clear enough to break them down to tasks according to your current knowledge about requirements.  
-+ The tasks in the second iteration are defined at the proper level of granularity (90% of tasks take less than 16 hours, no task is larger than 40 hours).
-
-In github issue tracker we have 4 labels for time consumption. 
+The tasks are present in Github issue tracker. In Github issue tracker we have 4 labels for time consumption. 
 The labels are: S, M, L, XL.
 + The label S means that the task takes up to 8 hours. 
 + The label M means that the task takes from 8 to 16 hours. 
