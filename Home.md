@@ -1,4 +1,12 @@
+![](https://raw.githubusercontent.com/crypotex/taas/develop/docs/images/taaslogohor.jpg)
+
 ## Welcome to the taas wiki!
+
+#### Why the system will be built and for whom it is useful?
+
+The system will be built for Tartu Agility Arendusselts, which is a non-governmental organization that allows dog owners to use dog agility training grounds. Right now, the users have to send an e-mail to the administrator to book a time. All of the reservations are then added to the Google spreadsheet manually. It means that the admin does all the tedious work. The system would save admin's time and would also be much easier to use for the customers.
+
+***
 
 #### Iteration 1
 + [Functional requirements](https://github.com/crypotex/taas/wiki/Functional-requirements)
@@ -6,6 +14,8 @@
 + [Project plan](https://github.com/crypotex/taas/wiki/Project-plan)
 + [Use cases](https://github.com/crypotex/taas/wiki/Use-cases)
 + [Issue tracker](https://github.com/crypotex/taas/issues)
+
+***
 
 #### Iteration 2
 
