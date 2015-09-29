@@ -1,9 +1,3 @@
-#### Why the system will be built and for whom it is useful?
-
-The system will be built for Tartu Agility Arendusselts, which is a non-governmental organization that allows dog owners to use dog agility training grounds. Right now, the users have to send an e-mail to the administrator to book a time. All of the reservations are then added to the Google spreadsheet manually. It means that the admin does all the tedious work. The system would save admin's time and would also be much easier to use for the customers.
-
-***
-
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up.  
 **UU-2** After user creation request verification by admin user, unverified user shall receive email notification.  
