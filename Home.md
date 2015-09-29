@@ -22,3 +22,6 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 #### Iteration 3
 
 #### Iteration 4
+
+#### Authors
+Annika Laumets, Viktoria Plemakova, Dmitri Tšumak, Andre Tättar
