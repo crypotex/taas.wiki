@@ -1,5 +1,5 @@
 ### Use case 9 
-Opening gate at a specific time for user and opening gate for the admin all the time (GS-2 System shall be able to keep a log (i.e. gate opening and closing, authorizations).)
+
  + **Name:**  
   Admin can open the gate at all times.
 
