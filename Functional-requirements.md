@@ -56,7 +56,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
    **AU-4** Admin user shall be able to verify new users. [Use case: _Verification of new users_](https://github.com/crypotex/taas/wiki/_Use-case-10)  
    **AU-5** Admin user shall be able to delete users.  
    **AU-6** Admin user shall be able to view profiles of the users.  
-   **AU-7** Admin user shall be able to modify profiles of the users.    
+   **AU-7** Admin user shall be able to modify profiles of the users. [Admin can modify user data](https://github.com/crypotex/taas/wiki/_Use-case-20)    
    **AU-8** Admin user shall be able to modify amount of the money on the users’ balance. [Use case: _Admin can change a user's balance_](https://github.com/crypotex/taas/wiki/_Use-case-12)  
    **AU-9** Admin user shall be able to reset user's passwords. [Use case: _Admin can reset a user's password_](https://github.com/crypotex/taas/wiki/_Use-case-11)  
    **AU-10** Admin user shall be able to reactivate user's account.  
