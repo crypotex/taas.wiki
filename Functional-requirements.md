@@ -29,8 +29,8 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
    **VU-8** Verified user shall be able to see his current reservations. [Use case: _Viewing upcoming and past reservations_](https://github.com/crypotex/taas/wiki/_Use-case-1#use-case-1)  
    **VU-9** Verified user shall be able to make reservations at given timeslots.  
    **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 15 minutes before the time stated in the reservation. [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)  
-   **VU-11** Verified user shall be able to remove reservation before payment and after payment but not 24 hours before the time stated in the reservation.  
-   **VU-12** Verified user shall be able choose between different payment options while doing reservation (i.e. via bank link or account balance).  
+   **VU-11** Verified user shall be able to remove reservation before payment and after payment but not 24 hours before the time stated in the reservation. [Use case: _Cancelling a reservation_](https://github.com/crypotex/taas/wiki/Use-cases#use-case-2)  
+   **VU-12** Verified user shall be able choose between different payment options while doing reservation (i.e. via bank link or account balance). [Use case: _Making a reservation with account balance_](https://github.com/crypotex/taas/wiki/Use-cases#use-case-1)  
    **VU-13** Verified user shall receive email notification about successful payment.
 
 5. **Account balance**
