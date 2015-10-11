@@ -1,21 +1,26 @@
 ### Use case 2
 
- + Name  
+ + **Name**  
   Adding money to account balance.
- + Description  
+
+ + **Description**  
   Verified user adds money to his account balance. 
- + Actor(s)  
+
+ + **Actor(s)**  
   Verified user.
- + Preconditions
+
+ + **Preconditions**
    + The user has logged in.
    + The user is at front page with the booked calendar. 
    + The user’s bank balance is bigger than zero. 
    + The user’s account balance is x euros. 
- + Postconditions
+
+ + **Postconditions**
    + The user is at the front page with the booking calendar. 
    + The user has x + y euros in his account balance. 
    + y euros is deducted from the user’s bank balance.  
- + Ideal scenario
+
+ + **Ideal scenario**
    + The user clicks on the account balance button on the front page (i. e. x €). 
    + The user is redirected to the account balance page where he can view his current account balance (x euros) and a button with text “Add money”.  
    + The user clicks the “Add money” button and the list of banks opens up beneath the button.
@@ -24,5 +29,6 @@
    + The user logs in to the bank system. 
    + The user enters the desired amount on the bank’s page and confirms the payment. 
    + The user is redirected to the front page of the reservation system. 
- + Exceptions
+
+ + **Exceptions**
    + The user tries doesn’t confirm the payment on the bank’s page. No money is deducted from the user’s bank balance and no money is added to the account balance. 
