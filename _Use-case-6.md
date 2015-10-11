@@ -18,6 +18,8 @@
 
  + **Ideal scenario**
    + The user clicks on his name on the top of the page. 
-   + The user is redirected to the account page with tabs at the top of the page (account modification tab and reservations tab).  The default tab is the account modification tab. 
+   + The user is redirected to the account page with tabs at the top of the page (account modification tab and reservations tab). The default tab is the account modification tab. 
    + The user clicks on the “Deactivate” button. 
+   + The user is redirected to the deactivation page and asked to enter his password.
+   + The user enters his password and clicks "Deactivate" button.
    + The user is redirected to the front page of the system and the system shows a text on the top of the page about successful deactivation. 
