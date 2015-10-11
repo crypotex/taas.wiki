@@ -19,3 +19,5 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 + [Use case 17](https://github.com/crypotex/taas/wiki/_Use-case-17)
 + [Use case 18](https://github.com/crypotex/taas/wiki/_Use-case-18)
 + [Use case 19](https://github.com/crypotex/taas/wiki/_Use-case-19)
++ [Use case 20](https://github.com/crypotex/taas/wiki/_Use-case-20)
++ [Use case 21](https://github.com/crypotex/taas/wiki/_Use-case-21)
