@@ -70,7 +70,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
 
    **AU-13** Admin user shall be able to view all the reservations.  
    **AU-14** Admin user shall be able to add a new reservation for other users. [Use case: _Admin can add a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-17)  
-   **AU-15** Admin user shall be able to modify all the reservations.  
+   **AU-15** Admin user shall be able to modify all the reservations. [Use case: _Admin can modify a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-18)  
    **AU-16** Admin user shall be able to remove all the reservations.  
 
 #### Gate System
