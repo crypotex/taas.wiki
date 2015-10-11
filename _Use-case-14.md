@@ -29,3 +29,7 @@
    + Admin goes to the wrong page and does not see the login form.
    + Admin inserts the password incorrectly. An error is shown because the password is wrong. Admin has to insert the correct password.
    + Application says that there is no such user. This might happen if the user is not a superuser (i.e admin) or there is no such user in the database.
+
++ **Related mockups**
+   + [Admin login](https://github.com/crypotex/taas/wiki/Mockup#admin-login)
+   + [Admin homepage](https://github.com/crypotex/taas/wiki/Mockup#admin-homepage)
