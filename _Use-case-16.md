@@ -14,7 +14,7 @@
    + The verified user has made a reservation
    + The verified user is at the agility course field
 
-  + **Postconditions:**  
+ + **Postconditions:**  
    + The gate system will log gate opening, authorization and the person who did it
    + Person gets to open the gate and enter onto the agility course field and can start training
 
