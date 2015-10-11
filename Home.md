@@ -18,9 +18,12 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 ***
 
 #### Iteration 2
++ [Build process and deployment]()
++ [Continous Integration](https://github.com/crypotex/taas/wiki/Continuous-Integration)
 + [Detailed requirements](https://github.com/crypotex/taas/wiki/Detailed-requirements)
 + [Mockups]()
-
++ [Scope]()
++ [Release notes]()
 ***
 
 #### Iteration 3
