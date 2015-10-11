@@ -40,7 +40,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
 
 6. **Other**
 
-   **VU-17** Verified user shall be able to open the gate at the specific field where reservations were made.  
+   **VU-17** Verified user shall be able to open the gate at the specific field where reservations were made. [Use case: _Opening gate for authorized person with reservation_](https://github.com/crypotex/taas/wiki/_Use-case-16)    
    **VU-18** Verified user shall be able to perform unverified user's operations.  
 
 #### Admin user
@@ -69,7 +69,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
 4. **Reservations**
 
    **AU-13** Admin user shall be able to view all the reservations.  
-   **AU-14** Admin user shall be able to add a new reservation for other users.  
+   **AU-14** Admin user shall be able to add a new reservation for other users. [Use case: _Admin can add a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-17)  
    **AU-15** Admin user shall be able to modify all the reservations.  
    **AU-16** Admin user shall be able to remove all the reservations.  
 
