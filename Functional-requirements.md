@@ -78,3 +78,8 @@
 #### System
 
    **S-1** System shall add a gate PIN to users automatically after users' verification.
+
+
+
+#### Modifications in functional requirements
+**VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 30 minutes before the time stated in the reservation. [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)  
