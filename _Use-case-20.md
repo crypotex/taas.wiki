@@ -23,10 +23,10 @@
    + Admin clicks save
    + User info is modified 
 
-**Exceptions:**
+ + **Exceptions:**
   + Wrong input data by admin. Admin has to pay close attention to modified user data and what he/she inserts. 
 
-+ **Related mockups**
+ + **Related mockups**
    + [Admin login](https://github.com/crypotex/taas/wiki/Mockup#admin-login)
    + [Admin homepage](https://github.com/crypotex/taas/wiki/Mockup#admin-homepage)
    + [Users](https://github.com/crypotex/taas/wiki/Mockup#users)
