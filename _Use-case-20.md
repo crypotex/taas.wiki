@@ -3,7 +3,7 @@
  + **Name:**  
    Admin can modify user data
 
-  + **Description:**  
+ + **Description:**  
    Admin can modify user data on the admin user page
 
  + **Actor(s):**  
