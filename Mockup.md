@@ -1,5 +1,6 @@
 # Project mockup
-Our mockup can be found as a PDF file on our documentation page, [here](http://taas.readthedocs.org/en/latest/customer/mock.html). PDF file includes clickable links and buttons which help to better understand navigation on the webpage. Below are presented all the different views as separate PNGs to be able to link them with specific use cases and functional requirements. Each picture has some comments to understand what is going on.
+Our mockup can be found as a PDF file on our documentation page, [here](http://taas.readthedocs.org/en/latest/customer/mock.html). PDF file includes clickable links and buttons which help to better understand navigation on the webpage. Below are presented all the different views as separate PNGs to be able to link them with specific use cases and functional requirements. Each picture has some comments to understand what is going on.  
+**_NB! Admin panel pictures are clickable (otherwise it is hard to understand)._**
 
 #### TABLE OF CONTENTS:
 1. **Unverified and verified user**
@@ -117,59 +118,59 @@ _Actor(s): verified user_
 #### Admin login
 _Actor(s): admin user_
 
-![Admin login page](http://i.imgur.com/tFkJ9ha.png)
+[![Admin login page](http://i.imgur.com/tFkJ9ha.png)](http://i.imgur.com/tFkJ9ha.png)
 
 ***
 
 #### Admin homepage
 _Actor(s): admin user_
 
-![Admin homepage](http://i.imgur.com/w07q3rU.png)
+[![Admin homepage](http://i.imgur.com/w07q3rU.png)](http://i.imgur.com/w07q3rU.png)
 
 ***
 
 #### Users
 _Actor(s): admin user_
 
-![Users](http://i.imgur.com/F76383s.png)
+[![Users](http://i.imgur.com/F76383s.png)](http://i.imgur.com/F76383s.png)
 
 ***
 
 #### Add user
 _Actor(s): admin user_
 
-![Add user](http://i.imgur.com/nInguuS.png)
+[![Add user](http://i.imgur.com/nInguuS.png)](http://i.imgur.com/nInguuS.png)
 
 ***
 
 #### Change user
 _Actor(s): admin user_
 
-![Change user](http://i.imgur.com/C3izn0f.png)
+[![Change user](http://i.imgur.com/C3izn0f.png)](http://i.imgur.com/C3izn0f.png)
 
 ***
 
 #### Reservations
 _Actor(s): admin user_
 
-![Reservations](http://i.imgur.com/k0YLlkl.png)
+[![Reservations](http://i.imgur.com/k0YLlkl.png)](http://i.imgur.com/k0YLlkl.png)
 
 ***
 
 #### Add reservation
 _Actor(s): admin user_
 
-![Add reservation](http://i.imgur.com/0uUUIgF.png)
+[![Add reservation](http://i.imgur.com/0uUUIgF.png)](http://i.imgur.com/0uUUIgF.png)
 
 ***
 
 #### Fields
 _Actor(s): admin user_
 
-![Fields](http://i.imgur.com/l3xVl5H.png)
+[![Fields](http://i.imgur.com/l3xVl5H.png)](http://i.imgur.com/l3xVl5H.png)
 ***
 
 #### Change field
 _Actor(s): admin user_
 
-![Change field](http://i.imgur.com/OanQ3Z2.png)
+[![Change field](http://i.imgur.com/OanQ3Z2.png)](http://i.imgur.com/OanQ3Z2.png)
