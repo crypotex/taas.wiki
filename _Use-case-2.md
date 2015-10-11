@@ -32,3 +32,7 @@
 
  + **Exceptions**
    + The user tries doesn’t confirm the payment on the bank’s page. No money is deducted from the user’s bank balance and no money is added to the account balance. 
+
+ + **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Account balance](https://github.com/crypotex/taas/wiki/Mockup#account-balance)
