@@ -23,6 +23,7 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 + [Detailed requirements](https://github.com/crypotex/taas/wiki/Detailed-requirements)
 + [Mockup](https://github.com/crypotex/taas/wiki/Mockup)
 + [Scope](https://github.com/crypotex/taas/wiki/Scope)
++ [Meetings with the client](https://github.com/crypotex/taas/wiki/Meetings-with-the-client)
 + [Release notes]()
 
 ***
