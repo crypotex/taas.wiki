@@ -37,6 +37,9 @@
   + The user tries to select unavailable timeslot(s) on a ground(s). The system notifies the user to select a timeslot that is available.  
   + The user tries to pay with account balance but the sum of payment is bigger than the money on account balance. The system notifies the user that the money on account balance is insufficient and that the user has to pay with a bank link.  
 
+ + **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Booking confirmation & payment](https://github.com/crypotex/taas/wiki/Mockup#booking-confirmation--payment)
 
 ## Use Case 2
  + **Name**    
@@ -66,3 +69,8 @@
    + The user selects "Yes".  
    + The reservation is cancelled and the money is added to the user's account balance.  
    + The upcoming reservations page is refreshed and the cancelled reservation is not displayed anymore. 
+
++ **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
+   + [Bookings](https://github.com/crypotex/taas/wiki/Mockup#bookings)
