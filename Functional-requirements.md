@@ -1,6 +1,6 @@
 ## Functional requirements
 
-All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link. Modifications in functional requirements can be found at the very end of this page, or click [here](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements).
+All **detailed requirements** are accessible from [**here**](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link. **Modifications** in functional requirements can be found at the very end of this page, or click [**here**](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements).
 
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
@@ -57,7 +57,7 @@ All detailed requirements are accessible from [here](https://github.com/crypotex
    **AU-5** Admin user shall be able to delete users.  
    **AU-6** Admin user shall be able to view profiles of the users.  
    **AU-7** Admin user shall be able to modify profiles of the users.    
-   **AU-8** Admin user shall be able to modify amount of the money on the users’ balance.  
+   **AU-8** Admin user shall be able to modify amount of the money on the users’ balance. [Use case: Admin can change a user's balance](https://github.com/crypotex/taas/wiki/_Use-case-12)  
    **AU-9** Admin user shall be able to reset user's passwords. [Use case: Admin can reset a user's password](https://github.com/crypotex/taas/wiki/_Use-case-11)  
    **AU-10** Admin user shall be able to reactivate user's account.  
 
