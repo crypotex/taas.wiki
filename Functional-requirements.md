@@ -47,7 +47,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
  
 1. **Authentication**  
 
-   **AU-1** Admin user shall be able to sign in to the admin page.  
+   **AU-1** Admin user shall be able to sign in to the admin page. [_Use case: Admin can log into admin page_](https://github.com/crypotex/taas/wiki/_Use-case-14)
    **AU-2** Admin user shall be able to sign out of the admin page. 
 
 2. **Users**
@@ -64,7 +64,7 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
 3. **History**
 
    **AU-11** Admin user shall be able to view a combined report of every month's reservations.  
-   **AU-12** Admin user shall be able to view and archive gate log. [_Admin can view the gate log_](https://github.com/crypotex/taas/wiki/_Use-case-13)
+   **AU-12** Admin user shall be able to view and archive gate log. [Use case:_Admin can view the gate log_](https://github.com/crypotex/taas/wiki/_Use-case-13)
 
 4. **Reservations**
 
