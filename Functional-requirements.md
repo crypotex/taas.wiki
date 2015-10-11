@@ -1,6 +1,6 @@
 ## Functional requirements
 
-All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link. Modifications in functional requirements can be found at the very end of this page.
+All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link. Modifications in functional requirements can be found at the very end of this page, or click [here](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements).
 
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
