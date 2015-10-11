@@ -12,7 +12,8 @@
  + **Preconditions**
    + The user has logged in.
    + The user is at the front page of the system. 
-   + Postconditions
+
+ + **Postconditions**
    + The user’s account is deactivated. 
    + The user is unable to log in. 
 
@@ -23,3 +24,8 @@
    + The user is redirected to the deactivation page and asked to enter his password.
    + The user enters his password and clicks "Deactivate" button.
    + The user is redirected to the front page of the system and the system shows a text on the top of the page about successful deactivation. 
+
++ **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
+   + [Deactivate account](https://github.com/crypotex/taas/wiki/Mockup#deactivate-account)
