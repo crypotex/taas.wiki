@@ -27,4 +27,6 @@
    + The user views his reservations for the selected month.
 
  + **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
    + [Bookings](https://github.com/crypotex/taas/wiki/Mockup#bookings)
