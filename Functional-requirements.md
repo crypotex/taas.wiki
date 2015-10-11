@@ -1,7 +1,5 @@
 #### Unverified user
-**UU-1** Unverified user shall be able to sign up. 
-+ [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4) 
-
+**UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
 **UU-2** After user creation request verification by admin user, unverified user shall receive email notification.  
 **UU-3** Unverified user shall be able to see reservations for the dog agility training ground.
 
@@ -9,34 +7,24 @@
 
 1. **Authentication**  
 
-   **VU-1** Verified user shall be able to sign in.  
-   + [Use case: _Logging in_](https://github.com/crypotex/taas/wiki/_Use-case-5)
-
+   **VU-1** Verified user shall be able to sign in. [Use case: _Logging in_](https://github.com/crypotex/taas/wiki/_Use-case-5)  
    **VU-2** Verified user shall be able to sign out. 
 
 2. **Profile**
 
    **VU-3** Verified user shall be able to view his profile.  
-   **VU-4** Verified user shall be able to change his profile (i.e. password, email address, mobile number).  
-   + [Use case: _Modifying user’s information_](https://github.com/crypotex/taas/wiki/_Use-case-3)
-
-   **VU-5** Verified user shall be able to close his account.
-   + [Use case: _Account deactivation_](https://github.com/crypotex/taas/wiki/_Use-case-6)
+   **VU-4** Verified user shall be able to change his profile (i.e. password, email address, mobile number). [Use case: _Modifying user’s information_](https://github.com/crypotex/taas/wiki/_Use-case-3)  
+   **VU-5** Verified user shall be able to close his account. [Use case: _Account deactivation_](https://github.com/crypotex/taas/wiki/_Use-case-6)  
 
 3. **History**
 
-   **VU-6** Verified user shall be able to see history of the his reservations.  
-   + [Use case: _Viewing upcoming and past reservations_](https://github.com/crypotex/taas/wiki/_Use-case-1#use-case-1)  
+   **VU-6** Verified user shall be able to see history of the his reservations. [Use case: _Viewing upcoming and past reservations_](https://github.com/crypotex/taas/wiki/_Use-case-1#use-case-1)    
 
 4. **Reservations**
 
-   **VU-8** Verified user shall be able to see his current reservations.  
-   + [Use case: _Viewing upcoming and past reservations_](https://github.com/crypotex/taas/wiki/_Use-case-1#use-case-1)  
-
+   **VU-8** Verified user shall be able to see his current reservations. [Use case: _Viewing upcoming and past reservations_](https://github.com/crypotex/taas/wiki/_Use-case-1#use-case-1)  
    **VU-9** Verified user shall be able to make reservations at given timeslots.  
-   **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 15 minutes before the time stated in the reservation.  
-   + [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)
-
+   **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 15 minutes before the time stated in the reservation. [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)  
    **VU-11** Verified user shall be able to remove reservation before payment and after payment but not 24 hours before the time stated in the reservation.  
    **VU-12** Verified user shall be able choose between different payment options while doing reservation (i.e. via bank link or account balance).  
    **VU-13** Verified user shall receive email notification about successful payment.
@@ -44,8 +32,7 @@
 5. **Account balance**
 
    **VU-14** Verified user shall be able to see his/hers account balance.  
-   **VU-15** Verified user shall be able to add money to his account balance.
-   + [Use case: _Adding money to account balance_](https://github.com/crypotex/taas/wiki/_Use-case-2)
+   **VU-15** Verified user shall be able to add money to his account balance. [Use case: _Adding money to account balance_](https://github.com/crypotex/taas/wiki/_Use-case-2)  
 
 6. **Other**
 
