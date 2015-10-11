@@ -27,3 +27,8 @@
  + **Exceptions**
    + The user enters incorrect e-mail address and/or password. The system will give a warning message that says to enter correct e-mail address and password. 
    + The user leaves some fields unfilled. The system will stay on the login page without logging the user in and shows the unfilled field with a red border. 
+
+ + **Related mockups**
+   + [Booking system homepage (not logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-not-logged-in)
+   + [Login page](https://github.com/crypotex/taas/wiki/Mockup#login-page)
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
