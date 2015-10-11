@@ -1,7 +1,7 @@
 ### Use case 11
 
  + **Name:**  
-  Admin can reset a user's password
+  Admin can reset a user's password.
 
  + **Description:**  
   Admin can reset a user's password.
@@ -22,7 +22,7 @@
 
  + **Ideal Scenario:**
    + Admin logs into the admin page.
-   + Admin goes to the users page on admin panel.
+   + Admin goes to the users page on admin page.
    + Admin selects the user that he wants to reset the password on.
    + Admin goes to the change password page.
    + Admin inserts the new password into the password and password confirmation fields.
