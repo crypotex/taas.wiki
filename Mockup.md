@@ -1,3 +1,35 @@
+# Project mockup
+Our mockup can be found as a PDF file on our documentation page, [here](http://taas.readthedocs.org/en/latest/customer/mock.html). PDF file includes clickable links and buttons which help to better understand navigation on the webpage. Below are presented all the different views as separate PNGs to be able to link them with specific use cases and functional requirements.
+
+#### TABLE OF CONTENTS:
+1. **Unverified and verified user**
+   1. [Booking system homepage (not logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-not-logged-in)
+2. **Verified user**
+   2. [Login page](https://github.com/crypotex/taas/wiki/Mockup#login-page)
+   3. [Lost password?](https://github.com/crypotex/taas/wiki/Mockup#lost-password)
+   4. [Reset password](https://github.com/crypotex/taas/wiki/Mockup#reset-password)
+   5. [Registration](https://github.com/crypotex/taas/wiki/Mockup#register)
+   6. [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   7. [Booking confirmation & payment](https://github.com/crypotex/taas/wiki/Mockup#booking-confirmation--payment)
+   8. [Account balance](https://github.com/crypotex/taas/wiki/Mockup#account-balance)
+   9. [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
+   10. [Deactivate account](https://github.com/crypotex/taas/wiki/Mockup#deactivate-account)
+   11. [Bookings](https://github.com/crypotex/taas/wiki/Mockup#bookings)
+   12. [Edit booking](https://github.com/crypotex/taas/wiki/Mockup#edit-booking)
+3. **Admin user**
+   13. [Admin login](https://github.com/crypotex/taas/wiki/Mockup#admin-login)
+   14. [Admin homepage](https://github.com/crypotex/taas/wiki/Mockup#admin-homepage)
+   15. [Users](https://github.com/crypotex/taas/wiki/Mockup#users)
+   16. [Add user](https://github.com/crypotex/taas/wiki/Mockup#add-user)
+   17. [Change user](https://github.com/crypotex/taas/wiki/Mockup#change-user)
+   18. [Reservations](https://github.com/crypotex/taas/wiki/Mockup#reservations)
+   19. [Add reservation](https://github.com/crypotex/taas/wiki/Mockup#add-reservation)
+   20. [Fields](https://github.com/crypotex/taas/wiki/Mockup#fields)
+   21. [Change field](https://github.com/crypotex/taas/wiki/Mockup#change-field)
+
+
+***
+
 #### Booking system homepage (not logged in) 
 _Actor(s): verified user, unverified user_
 
