@@ -2,9 +2,11 @@
 
 **Time and duration:** 3rd September for one hour 
 
-**Attendees:** Tambet Matiisen (one of the clients) and Annika Laumets, Viktoria Plemakova, Andre Tättar (team members)
+**Attendees:** 
+*Client(s):* Tambet Matiisen
+*Team:* Annika Laumets, Viktoria Plemakova, Andre Tättar
 
-**Topics discussed:**  
+**Topics discussed:** Project introduction. Functional requirements. Non-functional requirements.
   
 
 
