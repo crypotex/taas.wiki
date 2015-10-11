@@ -33,3 +33,7 @@
  + **Exceptions**
    + The user leaves some field(s) unfilled. The system will give a warning message about the unfilled field(s). 
    + The user enters an e-mail address that is already in use. The system will give a warning message about the e-mail address. 
+
+ + **Related mockups**
+   + [Booking system homepage (not logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-not-logged-in)
+   + [Register](https://github.com/crypotex/taas/wiki/Mockup#register)
