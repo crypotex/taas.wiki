@@ -29,3 +29,9 @@
  + **Exceptions**
    + The user enters an e-mail address that is not in the database. The system will give a warning about the unknown e-mail address. 
    + The user enters the new passwords on the e-mail link incorrectly. The system will give a warning message about mismatched passwords. 
+
++ **Related mockups**
+   + [Booking system homepage (not logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-not-logged-in)
+   + [Login page](https://github.com/crypotex/taas/wiki/Mockup#login-page)
+   + [Lost password](https://github.com/crypotex/taas/wiki/Mockup#lost-password)
+   + [Reset password](https://github.com/crypotex/taas/wiki/Mockup#reset-password)
