@@ -1,0 +1,1 @@
+Application UI is prototyped using wireframes or mockyps and the detailed requirements contain are linked to the corresponding UI screens.
