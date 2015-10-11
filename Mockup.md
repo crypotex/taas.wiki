@@ -1,6 +1,7 @@
 # Project mockup
-Our mockup can be found as a PDF file on our documentation page, [here](http://taas.readthedocs.org/en/latest/customer/mock.html). PDF file includes clickable links and buttons which help to better understand navigation on the webpage. Below are presented all the different views as separate PNGs to be able to link them with specific use cases and functional requirements. Each picture has some comments to understand what is going on.  
-**_NB! Admin panel pictures are clickable (otherwise it is hard to understand)._**
+Our mockup can be found as a PDF file on our documentation page, [here](http://taas.readthedocs.org/en/latest/customer/mock.html). PDF file includes clickable links and buttons which help to better understand navigation on the webpage. Actors are listed on the bottom of each page in PDF file.
+
+Below are presented all the different views as separate PNGs to be able to link them with specific use cases and functional requirements. Each picture has some comments to understand what is going on. **_NB! Admin panel pictures are clickable (otherwise it is hard to understand)._**
 
 #### TABLE OF CONTENTS:
 1. **Unverified and verified user**
