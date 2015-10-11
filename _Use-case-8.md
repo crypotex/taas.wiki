@@ -30,3 +30,9 @@
 
  + **Exceptions**
    + The user tries to select unavailable timeslot(s) on a ground(s). The system notifies the user to select a timeslot that is available.
+
++ **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
+   + [Bookings](https://github.com/crypotex/taas/wiki/Mockup#bookings)
+   + [Edit booking](https://github.com/crypotex/taas/wiki/Mockup#edit-booking)
