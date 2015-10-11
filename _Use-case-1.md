@@ -24,4 +24,7 @@
    + The upcoming and past reservations for the current month are being shown in the reservations tab.  
    + The user selects the desired month from the month selection. 
    + The reservation tab shows upcoming reservations if the month is in the future and past reservations if the month is in the past.
-   + The user views his reservations for the selected month.  
+   + The user views his reservations for the selected month.
+
+ + **Related mockups**
+   + [Bookings](https://github.com/crypotex/taas/wiki/Mockup#bookings)
