@@ -25,3 +25,7 @@
  + **Exceptions**
    + The user doesn’t fill all the required fields (first name, last name, phone number). The system will show a warning message about the unfilled field(s). 
    + The user wants to change the password, but doesn’t fill all the fields (old password, new password, new password confirmation). The system will show a warning message about the unfilled field(s).  
+
+ + **Related mockups**
+   + [Booking system homepage (logged in)](https://github.com/crypotex/taas/wiki/Mockup#booking-system-homepage-logged-in)
+   + [Update account](https://github.com/crypotex/taas/wiki/Mockup#update-account)
