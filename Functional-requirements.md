@@ -1,6 +1,6 @@
 ## Functional requirements
 
-All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases.
+All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link.
 
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
@@ -53,12 +53,12 @@ All detailed requirements are accessible from [here](https://github.com/crypotex
 2. **Users**
 
    **AU-3** Admin user shall be able to receive email notifications about new unverified users.  
-   **AU-4** Admin user shall be able to verify new users.  
+   **AU-4** Admin user shall be able to verify new users. [Use case: Verification of new users](https://github.com/crypotex/taas/wiki/_Use-case-10)  
    **AU-5** Admin user shall be able to delete users.  
    **AU-6** Admin user shall be able to view profiles of the users.  
    **AU-7** Admin user shall be able to modify profiles of the users.    
    **AU-8** Admin user shall be able to modify amount of the money on the users’ balance.  
-   **AU-9** Admin user shall be able to reset user's passwords.  
+   **AU-9** Admin user shall be able to reset user's passwords. [Use case: Admin can reset a user's password](https://github.com/crypotex/taas/wiki/_Use-case-11)  
    **AU-10** Admin user shall be able to reactivate user's account.  
 
 3. **History**
@@ -77,7 +77,7 @@ All detailed requirements are accessible from [here](https://github.com/crypotex
 
    **GS-1** System shall authorize a person by PIN/magnetic button.  
    **GS-2** System shall be able to keep a log (i.e. gate opening and closing, authorizations).  
-   **GS-3** System shall always allow administrator through the gate.
+   **GS-3** System shall always allow administrator through the gate. [Use case: Admin can open the gate at all times](https://github.com/crypotex/taas/wiki/_Use-case-9)
 
 #### System
 
