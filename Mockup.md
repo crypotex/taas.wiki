@@ -25,8 +25,9 @@ Our mockup can be found as a PDF file on our documentation page, [here](http://t
    17. [Change user](https://github.com/crypotex/taas/wiki/Mockup#change-user)
    18. [Reservations](https://github.com/crypotex/taas/wiki/Mockup#reservations)
    19. [Add reservation](https://github.com/crypotex/taas/wiki/Mockup#add-reservation)
-   20. [Fields](https://github.com/crypotex/taas/wiki/Mockup#fields)
-   21. [Change field](https://github.com/crypotex/taas/wiki/Mockup#change-field)
+   20. [Change reservation](https://github.com/crypotex/taas/wiki/Mockup#change-reservation)
+   21. [Fields](https://github.com/crypotex/taas/wiki/Mockup#fields)
+   22. [Change field](https://github.com/crypotex/taas/wiki/Mockup#change-field)
 
 
 ***
@@ -161,6 +162,13 @@ _Actor(s): admin user_
 _Actor(s): admin user_
 
 [![Add reservation](http://i.imgur.com/0uUUIgF.png)](http://i.imgur.com/0uUUIgF.png)
+
+***
+
+#### Change reservation
+_Actor(s): admin user_
+
+[![Change reservation](http://i.imgur.com/lnZFaxB.png)](http://i.imgur.com/lnZFaxB.png)
 
 ***
 
