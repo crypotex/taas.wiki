@@ -1,35 +1,34 @@
-Use case x
+### Use case 16
 
-Name: Opening gate for authorized person with reservation
+ + **Name:**  
+   Opening gate for authorized person with reservation
 
-Description: After verified user has made a reservation, 
-	he/she will be able to open the gate at the agility course
+ + **Description:**  
+   After verified user has made a reservation, he/she will be able to open the gate at the agility course field
 
-Actor(s): Verified user
+ + **Actor(s):**  
+   Verified user
 
-Preconditions:
-1) The v. user has and knows his/hers pin number
-2) The v. user has made a reservation
-3) The v. user is at the agility course.
-4*) The v. user has a chip. 
+ + **Preconditions:**  
+   + The verified user has and knows his/hers pin number
+   + The verified user has made a reservation
+   + The verified user is at the agility course field
 
-Postconditions: 
-1) The gate system will log gate opening, authorization and the person who did it. 
-2) Person gets to go in the gate and onto the agility course and can start training. 
+  + **Postconditions:**  
+   + The gate system will log gate opening, authorization and the person who did it
+   + Person gets to open the gate and enter onto the agility course field and can start training
 
-Ideal Scenario:
-1) The v. user inserts his/hers pin to the gatesystem via keyboard. 
-2) The v. user submits the password and waits response.
-3) Gate system opens the gate for the person. 
+ + **Ideal Scenario:**  
+   + The verified user inserts his/hers pin to the gate system via keyboard
+   + The verified user submits the password and waits for response
+   + Gate system opens the gate for the person
 
-Alternative scenarios: 
-1) The v. user puts his/hers chip to the chip reader.
-2) The gate system reads the chip. 
-3) The gate system opens the gate for the person. 
+ + **Alternative scenarios:**  
+  + The verified user puts his/hers chip to the chip reader
+  + The gate system reads the chip
+  + The gate system opens the gate for the person 
 
-Exceptions
-1) The v. user identified by the pin has no reservation in the gate system database and will not be let it. 
-2) The v. user submits the incorrect pin. Gate system notifies that the pin inserted is wrong.
-3) The chip reader does not recognize the pin and does not open the gate for that person. 
-
-2.1) 
+ + **Exceptions:**  
+  + The verified user identified by the pin has no reservation in the gate system database and will not be let it 
+  + The verified user submits the incorrect pin. Gate system notifies that the pin inserted is wrong.
+  + The chip reader does not recognize the chip pin (?) and does not open the gate for that person. 
