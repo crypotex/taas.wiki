@@ -30,3 +30,9 @@
 
  + **Exceptions:**
    + Admin inserts a float or wrong input into the budget field. An error message is shown.
+
++ **Related mockups**
+   + [Admin login](https://github.com/crypotex/taas/wiki/Mockup#admin-login)
+   + [Admin homepage](https://github.com/crypotex/taas/wiki/Mockup#admin-homepage)
+   + [Users](https://github.com/crypotex/taas/wiki/Mockup#users)
+   + [Change user](https://github.com/crypotex/taas/wiki/Mockup#change-user)
