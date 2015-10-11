@@ -1,4 +1,4 @@
-Use case 1
+### Use case 1
  + Name  
   Viewing upcoming and past reservations.  
  + Description  
