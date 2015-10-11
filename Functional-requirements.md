@@ -1,3 +1,7 @@
+## Functional requirements
+
+All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases.
+
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
 **UU-2** After user creation request verification by admin user, unverified user shall receive email notification.  
