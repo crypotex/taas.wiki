@@ -86,3 +86,58 @@ _Actor(s): verified user_
 _Actor(s): admin user_
 
 ![Admin login page](http://i.imgur.com/tFkJ9ha.png)
+
+***
+
+#### Admin homepage
+_Actor(s): admin user_
+
+![Admin homepage](http://i.imgur.com/w07q3rU.png)
+
+***
+
+#### Users
+_Actor(s): admin user_
+
+![Users](http://i.imgur.com/F76383s.png)
+
+***
+
+#### Add user
+_Actor(s): admin user_
+
+![Add user](http://i.imgur.com/nInguuS.png)
+
+***
+
+#### Change user
+_Actor(s): admin user_
+
+![Change user](http://i.imgur.com/C3izn0f.png)
+
+***
+
+#### Reservations
+_Actor(s): admin user_
+
+![Reservations](http://i.imgur.com/k0YLlkl.png)
+
+***
+
+#### Add reservation
+_Actor(s): admin user_
+
+![Add reservation](http://i.imgur.com/0uUUIgF.png)
+
+***
+
+#### Fields
+_Actor(s): admin user_
+
+![Fields](http://i.imgur.com/l3xVl5H.png)
+***
+
+#### Change field
+_Actor(s): admin user_
+
+![Change field](http://i.imgur.com/OanQ3Z2.png)
