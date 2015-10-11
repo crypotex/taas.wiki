@@ -1,6 +1,6 @@
 ## Functional requirements
 
-All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link.
+All detailed requirements are accessible from [here](https://github.com/crypotex/taas/wiki/Detailed-requirements) where you will find a list of use cases. Below on this page you will find a list of functional requirements. If a functional requirement has a related use case then it is accessible by link. Modifications in functional requirements can be found at the very end of this page.
 
 #### Unverified user
 **UU-1** Unverified user shall be able to sign up. [Use case: _Registering_](https://github.com/crypotex/taas/wiki/_Use-case-4)  
@@ -83,7 +83,7 @@ All detailed requirements are accessible from [here](https://github.com/crypotex
 
    **S-1** System shall add a gate PIN to users automatically after users' verification.
 
-
+***
 
 #### Modifications in functional requirements
 **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 30 minutes before the time stated in the reservation and can only choose a new timeslot on the same date as in the original reservation. [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)  
