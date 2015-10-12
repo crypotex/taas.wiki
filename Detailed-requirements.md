@@ -10,6 +10,11 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 | [#6](https://github.com/crypotex/taas/wiki/_Use-case-6) | Account deactivation |
 | [#7](https://github.com/crypotex/taas/wiki/_Use-case-7) | Resetting a lost password |
 | [#8](https://github.com/crypotex/taas/wiki/_Use-case-8) | Modifying a reservation |
+| [#9](https://github.com/crypotex/taas/wiki/_Use-case-9) | Admin can open the gate at all times |
+| [#10](https://github.com/crypotex/taas/wiki/_Use-case-10) | Verification of new users |
+| [#11](https://github.com/crypotex/taas/wiki/_Use-case-11) | Admin can reset a user's password |
+| [#12](https://github.com/crypotex/taas/wiki/_Use-case-12) | Admin can change a user's balance |
+| [#13](https://github.com/crypotex/taas/wiki/_Use-case-13) | Admin can view the gate log |
 
 + [Use case 9](https://github.com/crypotex/taas/wiki/_Use-case-9)
 + [Use case 10](https://github.com/crypotex/taas/wiki/_Use-case-10)
