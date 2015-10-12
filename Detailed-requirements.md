@@ -15,12 +15,8 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 | [#11](https://github.com/crypotex/taas/wiki/_Use-case-11) | Admin can reset a user's password |
 | [#12](https://github.com/crypotex/taas/wiki/_Use-case-12) | Admin can change a user's balance |
 | [#13](https://github.com/crypotex/taas/wiki/_Use-case-13) | Admin can view the gate log |
+| [#13](https://github.com/crypotex/taas/wiki/_Use-case-13) | Admin can view the gate log |
 
-+ [Use case 9](https://github.com/crypotex/taas/wiki/_Use-case-9)
-+ [Use case 10](https://github.com/crypotex/taas/wiki/_Use-case-10)
-+ [Use case 11](https://github.com/crypotex/taas/wiki/_Use-case-11)
-+ [Use case 12](https://github.com/crypotex/taas/wiki/_Use-case-12)
-+ [Use case 13](https://github.com/crypotex/taas/wiki/_Use-case-13)
 + [Use case 14](https://github.com/crypotex/taas/wiki/_Use-case-14)
 + [Use case 15](https://github.com/crypotex/taas/wiki/_Use-case-15)
 + [Use case 16](https://github.com/crypotex/taas/wiki/_Use-case-16)
