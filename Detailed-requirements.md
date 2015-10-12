@@ -9,8 +9,8 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 | [#5](https://github.com/crypotex/taas/wiki/_Use-case-5) | Logging in |
 | [#6](https://github.com/crypotex/taas/wiki/_Use-case-6) | Account deactivation |
 | [#7](https://github.com/crypotex/taas/wiki/_Use-case-7) | Resetting a lost password |
-| [#7](https://github.com/crypotex/taas/wiki/_Use-case-7) | Resetting a lost password |
-+ [Use case 8](https://github.com/crypotex/taas/wiki/_Use-case-8)
+| [#8](https://github.com/crypotex/taas/wiki/_Use-case-8) | Modifying a reservation |
+
 + [Use case 9](https://github.com/crypotex/taas/wiki/_Use-case-9)
 + [Use case 10](https://github.com/crypotex/taas/wiki/_Use-case-10)
 + [Use case 11](https://github.com/crypotex/taas/wiki/_Use-case-11)
