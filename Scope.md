@@ -1,4 +1,4 @@
-We have updated our [project plan](https://github.com/crypotex/taas/wiki/Project-plan), mainly tasks for iteration 3.
+We have updated our [project plan](https://github.com/crypotex/taas/wiki/Project-plan), mainly tasks for iteration 3 and 4.
 
 ##### Iteration 3
 
