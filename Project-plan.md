@@ -59,24 +59,26 @@ The labels are: S, M, L, XL.
 #### 2. iteration
 1. Calendar with booked slots (reservations for the dog agility training ground).
 2. Implement application authorization (signing in, signing out, registering).
-3. Implement history of bookings.
-4. Implement upcoming bookings. 
-5. Implement basic account modifications (changing user's profile and closing it) and viewing of the profile. 
-6. Implement making reservations for 1 or more timeslots without banklink and modifying them while making a reservation.
-7. Implement viewing user's account balance and adding money to the account balance without banklink. 
-8. Implement adding, modifying and removing reservations for admin user. 
-9. Implement sending unverified user an email notification after user creation request verification by admin user. 
-10. Implement changing the reservation 15 minutes before the time stated in the reservation. 
-11. Implement removing the reservation 24 hours before the time stated in the reservation.  
-12. Implement admin user's Users functionality (receiving email notifications about new unverified users, verifying new users, deleting users, viewing profiles of the users, modifying profiles of the users, modifying amount of the money on the users’ balance, resetting user's passwords, reactivating user's account).
+3. Implement basic account modifications (changing user's profile and closing it) and viewing of the profile. 
+4. Implement making reservations for 1 or more timeslots without banklink and modifying them while making a reservation.
+5. Implement adding, modifying and removing reservations for admin user. 
+6. Implement sending unverified user an email notification after user creation request verification by admin user. 
+7. Implement admin user's Users functionality (receiving email notifications about new unverified users, verifying new users, deleting users, viewing profiles of the users, modifying profiles of the users, modifying amount of the money on the users’ balance, resetting user's passwords, reactivating user's account).
 
 
 #### 3. iteration
-1. Implement adding money to user's account balance with banklink. 
-2. Implement paying for the reservation with a banklink. 
+1. Implement bank link transactions
+2. Implement SSL encryption 
 3. Implement receiving email notification about successful payment.
 4. Implement adding a gate PIN to users automatically after users' verification.
 5. Implement viewing a combined report of every month's reservations for admin user.
+6. Implement history of bookings and upcoming bookings. 
+8. Implement viewing user's account balance and adding money to the account balance without banklink. 
+10. Implement changing the reservation 15 minutes before the time stated in the reservation. 
+11. Implement removing the reservation 24 hours before the time stated in the reservation.  
+12. Dynamic design
+13. Page translations
+14. Add and test browser support
 
 
 #### 4. iteration
