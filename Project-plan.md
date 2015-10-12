@@ -60,10 +60,9 @@ The labels are: S, M, L, XL.
 1. Calendar with booked slots (reservations for the dog agility training ground).
 2. Implement application authorization (signing in, signing out, registering).
 3. Implement basic account modifications (changing user's profile and closing it) and viewing of the profile. 
-4. Implement making reservations for 1 or more timeslots without banklink and modifying them while making a reservation.
-5. Implement adding, modifying and removing reservations for admin user. 
-6. Implement sending unverified user an email notification after user creation request verification by admin user. 
-7. Implement admin user's Users functionality (receiving email notifications about new unverified users, verifying new users, deleting users, viewing profiles of the users, modifying profiles of the users, modifying amount of the money on the users’ balance, resetting user's passwords, reactivating user's account).
+4. Implement adding, modifying and removing reservations for admin user. 
+5. Implement sending unverified user an email notification after user creation request verification by admin user. 
+6. Implement admin user's Users functionality (receiving email notifications about new unverified users, verifying new users, deleting users, viewing profiles of the users, modifying profiles of the users, modifying amount of the money on the users’ balance, resetting user's passwords, reactivating user's account).
 
 
 #### 3. iteration
@@ -79,6 +78,7 @@ The labels are: S, M, L, XL.
 12. Dynamic design.
 13. Page translations.
 14. Add and test browser support.
+15. Implement making reservations for 1 or more timeslots without banklink and modifying them while making a reservation.
 
 
 #### 4. iteration
