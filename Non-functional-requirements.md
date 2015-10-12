@@ -39,3 +39,6 @@
  + All user connections to TAAS should use SSL.
  + Users should access functionality and data only according to their roles.
  + If gate synchronization with server fails more than for 2 hours, gate will let in everyone with magnetic button or by pin.
+
+#### Non-functional requirements modifications
+ + TAAS front end logic should be written with JavaScript and jQuery.
