@@ -28,6 +28,8 @@ The system will be built for Tartu Agility Arendusselts, which is a non-governme
 + [Non-functional requirements modifications](https://github.com/crypotex/taas/wiki/Non-functional-requirements#non-functional-requirements-modifications)
 + [Release notes](https://github.com/crypotex/taas/wiki/_Release-notes)
 
+We have some modifications on [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements), [**non-functional requirements**](https://github.com/crypotex/taas/wiki/Non-functional-requirements) and [**project plan**](https://github.com/crypotex/taas/wiki/Project-plan) pages. Changes of the latter are described [**here**](https://github.com/crypotex/taas/wiki/Scope).
+
 ***
 
 #### Iteration 3
