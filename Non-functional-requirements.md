@@ -1,5 +1,7 @@
 ### System's non-functional requirements
 
+Non-functional requirements modifications can be found [**here**](https://github.com/crypotex/taas/wiki/Non-functional-requirements#non-functional-requirements-modifications).
+
 #### Architecture
   + TAAS architecture where possible should use open-source components.
   + TAAS should be designed to support extensibility for future development.
@@ -40,8 +42,10 @@
  + Users should access functionality and data only according to their roles.
  + If gate synchronization with server fails more than for 2 hours, gate will let in everyone with magnetic button or by pin.
 
-#### Non-functional requirements modifications
- + TAAS front end logic should be written with JavaScript and jQuery.
-
 #### Security
  + If gate synchronization with server fails more than for 24 hours, gate will let in everyone with magnetic button or by pin.
+
+***
+
+#### Non-functional requirements modifications
+ + TAAS front end logic should be written with JavaScript and jQuery.
