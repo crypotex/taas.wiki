@@ -1,3 +1,5 @@
+We have updated our [project plan](https://github.com/crypotex/taas/wiki/Project-plan), mainly tasks for iteration 3.
+
 ##### Iteration 3
 
 In iteration 3 we will make the desing dynamic and add translations. On the frontend side we will implement the page for user's reservations and adding money without banklink (further also on the backend). Also we will remove bugs from previous iterations if we have any. We will also implement bank link transactions, SSL encryption. Furthermore, we will do extensive testing on the bank links. 
