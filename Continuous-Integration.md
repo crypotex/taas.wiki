@@ -2,3 +2,4 @@ The environment at minimum monitors the VCS in use, checks out the new code, bui
 
 CI enviroment - https://travis-ci.org/crypotex/taas  
 CI build history - https://travis-ci.org/crypotex/taas/builds
+CI on branches - https://travis-ci.org/crypotex/taas/branches
