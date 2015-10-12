@@ -1,5 +1,7 @@
 At least 75% of the requirements identified and marked as in the scope of the work delivered at the end of the course are detailed in selected form (for example in use cases). Detailed requirements are in individual wiki pages/documents. Detailed requirements are accessible from the overall requirements list.
 
+You can view a specific use case by clicking on the ID. Use cases that were written during 1st iteration can be found [here](https://github.com/crypotex/taas/wiki/Use-cases)
+
 | Use case ID       | Use case name |
 | :-------------: |:-------------|
 | [#1](https://github.com/crypotex/taas/wiki/_Use-case-1) | Viewing upcoming and past reservations |
@@ -18,8 +20,8 @@ At least 75% of the requirements identified and marked as in the scope of the wo
 | [#14](https://github.com/crypotex/taas/wiki/_Use-case-14) | Admin can log into the admin page |
 | [#15](https://github.com/crypotex/taas/wiki/_Use-case-15) | Admin can archive gate log |
 | [#16](https://github.com/crypotex/taas/wiki/_Use-case-16) | Opening gate for authorized person with reservation |
-+ [Use case 17](https://github.com/crypotex/taas/wiki/_Use-case-17)
-+ [Use case 18](https://github.com/crypotex/taas/wiki/_Use-case-18)
-+ [Use case 19](https://github.com/crypotex/taas/wiki/_Use-case-19)
-+ [Use case 20](https://github.com/crypotex/taas/wiki/_Use-case-20)
-+ [Use case 21](https://github.com/crypotex/taas/wiki/_Use-case-21)
+| [#17](https://github.com/crypotex/taas/wiki/_Use-case-17) | Admin can add a reservation |
+| [#18](https://github.com/crypotex/taas/wiki/_Use-case-18) | Admin can modify a reservation |
+| [#19](https://github.com/crypotex/taas/wiki/_Use-case-19) | Admin can delete a reservation |
+| [#20](https://github.com/crypotex/taas/wiki/_Use-case-20) | Admin can modify user data |
+| [#21](https://github.com/crypotex/taas/wiki/_Use-case-21) | Admin can delete a user |
