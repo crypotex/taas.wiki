@@ -1,6 +1,4 @@
-At least 75% of the requirements identified and marked as in the scope of the work delivered at the end of the course are detailed in selected form (for example in use cases). Detailed requirements are in individual wiki pages/documents. Detailed requirements are accessible from the overall requirements list.
-
-You can view a specific use case by clicking on the ID. Use cases that were written during 1st iteration can be found [here](https://github.com/crypotex/taas/wiki/Use-cases).
+You can view a specific use case by clicking on the ID. Use cases that were written during 1st iteration can be found [**here**](https://github.com/crypotex/taas/wiki/Use-cases). Each use case is also accessible from [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements) page.
 
 | Use case ID       | Use case name |
 | :-------------: |:-------------|
