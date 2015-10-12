@@ -67,8 +67,8 @@ The labels are: S, M, L, XL.
 
 
 #### 3. iteration
-1. Implement bank link transactions
-2. Implement SSL encryption 
+1. Implement bank link transactions.
+2. Implement SSL encryption.
 3. Implement receiving email notification about successful payment.
 4. Implement adding a gate PIN to users automatically after users' verification.
 5. Implement viewing a combined report of every month's reservations for admin user.
@@ -76,9 +76,9 @@ The labels are: S, M, L, XL.
 8. Implement viewing user's account balance and adding money to the account balance without banklink. 
 10. Implement changing the reservation 15 minutes before the time stated in the reservation. 
 11. Implement removing the reservation 24 hours before the time stated in the reservation.  
-12. Dynamic design
-13. Page translations
-14. Add and test browser support
+12. Dynamic design.
+13. Page translations.
+14. Add and test browser support.
 
 
 #### 4. iteration
