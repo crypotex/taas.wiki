@@ -42,3 +42,5 @@
 
 #### Non-functional requirements modifications
  + TAAS front end logic should be written with JavaScript and jQuery.
+#### Security
+ + + If gate synchronization with server fails more than for 24 hours, gate will let in everyone with magnetic button or by pin.
