@@ -1,7 +1,7 @@
 The procedure for building the application is simple. Ideally it should be just a matter of running a script. If additional steps are needed to build the application, they should be clearly explained and easy to follow. If the application requires deployment, it should also be very simple to deploy the application.
 
 Our test server is located on the following address:
-`http://46.101.229.73:8080/`
+`http://46.101.229.73/`
 
 In order to update our project we just run following script on the server:
 ```
@@ -44,8 +44,6 @@ find . -name "*.pyc" -exec rm -rf {} \;
 echo "[+] Applying database migrations..." && echo
 $ENV_DIR/bin/python /home/deployer/taas/manage.py migrate --noinput > /dev/null
 
-echo "[+] Compiling grunt files..."
-grunt build > /dev/null
 
 echo "[+] Collecting static files..." && echo
 $ENV_DIR/bin/python /home/deployer/taas/manage.py collectstatic --noinput > /dev/null
