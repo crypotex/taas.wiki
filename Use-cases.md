@@ -53,7 +53,7 @@
 
  + **Preconditions**  
    + The user is logged in.  
-   + The user is at the upcoming reservations page. 
+   + The user is at the reservations page (the page that shows past and upcoming bookings). 
    + The user has a reservation. 
    + There is more than 24 hours before the time stated in the reservation. 
  
