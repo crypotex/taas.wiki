@@ -87,3 +87,4 @@ All **detailed requirements** are accessible from [**here**](https://github.com/
 
 #### Modifications in functional requirements
 **VU-10** Verified user shall be able to change reservation before payment and at any time after payment but not 30 minutes before the time stated in the reservation and can only choose a new timeslot on the same date as in the original reservation. [Use case: _Modifying a reservation_](https://github.com/crypotex/taas/wiki/_Use-case-8)  
+This modification is irrelevant now because we discussed it with the client and it should be 15 minutes. Thus the original functional requirement VU-10 is replacing this one.
