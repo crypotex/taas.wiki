@@ -15,3 +15,7 @@
 * Admin can see, create, edit, delete reservations
 * Admin can see, edit fields
 * Admin gets an email when there is a new user
+
+***
+
+## Release notes for iteration 3:
