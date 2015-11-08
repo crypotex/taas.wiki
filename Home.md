@@ -33,6 +33,12 @@ We have some modifications on [**functional requirements**](https://github.com/c
 ***
 
 #### Iteration 3
++ [Build process]()
++ [Automated tests]()
++ [Continous Integration](https://github.com/crypotex/taas/wiki/Continuous-Integration)
++ [Requirements]()
++ [Scope]()
++ [Release notes]()
 
 ***
 
