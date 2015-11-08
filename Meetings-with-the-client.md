@@ -37,3 +37,15 @@
 #### Emails
 
 A lot of communication between our team and client occurs via email. When we have a question, we send an email and they answer via email. Question examples: 1) Are the functional requirements complete? 2) Where to host the application? 
+
+***
+
+#### Fourth meeting
+
+**Time and duration:** 3rd of November for two hours
+
+**Attendees:**
++ **Client(s):** Jaanika Lillenberg
++ **Team:** Annika Laumets, Viktoria Plemakova, Andre Tättar, Dmitri Chumak
+
+**Topics discussed:** We discussed questions relating to how to implement functional requirements. How the design should look like. Showed the client what we have done already and gathered feedback. 
