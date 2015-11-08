@@ -37,8 +37,9 @@ We have some modifications on [**functional requirements**](https://github.com/c
 + [Automated tests]()
 + [Continous Integration](https://github.com/crypotex/taas/wiki/Continuous-Integration)
 + [Requirements]()
-+ [Scope]()
-+ [Release notes]()
++ [Scope](https://github.com/crypotex/taas/wiki/Scope)
++ [Release notes](https://github.com/crypotex/taas/wiki/_Release-notes#release-notes-for-iteration-3)
++ [Meetings with the client](https://github.com/crypotex/taas/wiki/Meetings-with-the-client#fourth-meeting)
 
 ***
 
