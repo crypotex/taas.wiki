@@ -19,3 +19,12 @@
 ***
 
 ## Release notes for iteration 3:
+* If user has pending reservations, all of the pages of the verified user show a timer. 
+* Alerts are shown when time is up on pending reservations. 
+* Tests on calendar and reservations.
+* User can view his upcoming and past reservations.
+* User can sort his upcoming and past reservations by month and year or by field. 
+* User can delete his upcoming reservations.
+* User can modify his upcoming reservations.
+
+**Known bugs:** 
