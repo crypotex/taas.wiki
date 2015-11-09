@@ -66,18 +66,10 @@ The labels are: S, M, L, XL.
 7. Implement making reservations for 1 or more timeslots without banklink and modifying them while making a reservation.
 
 #### 3. iteration
-1. Implement bank link transactions.
-2. Implement SSL encryption.
-3. Implement receiving email notification about successful payment.
-4. Implement adding a gate PIN to users automatically after users' verification.
-5. Implement viewing a combined report of every month's reservations for admin user.
-6. Implement history of bookings and upcoming bookings. 
-8. Implement viewing user's account balance and adding money to the account balance without banklink. 
-10. Implement changing the reservation 15 minutes before the time stated in the reservation. 
-11. Implement removing the reservation 24 hours before the time stated in the reservation.  
-12. Dynamic design.
-13. Page translations.
-14. Add and test browser support.
+1. Implement history of bookings and upcoming bookings. 
+2. Implement viewing user's account balance and adding money to the account balance without banklink. 
+3. Implement changing the reservation 15 minutes before the time stated in the reservation. 
+4. Implement removing the reservation 24 hours before the time stated in the reservation.  
 
 #### 4. iteration
 1. Implement opening the gate at the specific field where reservations were made for specific user.
@@ -85,3 +77,11 @@ The labels are: S, M, L, XL.
 3. Implement keeping a log (i.e. gate opening and closing, authorizations).
 4. Implement always allowing administrator through the gate.
 5. Implement viewing and archiving gate log for admin user.
+6. Implement bank link transactions.
+7. Implement SSL encryption.
+8. Implement receiving email notification about successful payment.
+9. Implement adding a gate PIN to users automatically after users' verification.
+10. Implement viewing a combined report of every month's reservations for admin user.
+11. Dynamic design.
+12. Page translations.
+13. Add and test browser support.
