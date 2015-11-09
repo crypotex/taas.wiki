@@ -28,5 +28,6 @@
 * User can modify his upcoming reservations.
 
 **Known bugs:**
+
 1. After making reservations, logging out and back in again, does not remove unpaid reservations.  
 2. Does not show errors on form.html page, i.e. the page where user has to enter his e-mail to get instructions for resetting password.  
