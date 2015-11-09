@@ -18,4 +18,4 @@ Issues 58-66 are currently under Iteration 4. Although there are many issues in 
 ***
 
 ##### Modifications
-Since our client still hadn't decided on Tuesday what service to user for the banklinks we didn't have time to implement anything related to them. So we are moving implementing bank link transactions, SSL encryption and banklink testing to 4th iteration. Furthermore, we didn't finish all the frontend pages in time to test them properly for 3rd iteration, so we are also moving dynamic design and translations to 4th iteration.
+Since our client still hadn't decided on Tuesday what service to use for the banklinks we didn't have time to implement anything related to them. So we are moving implementing bank link transactions, SSL encryption and banklink testing to 4th iteration. Furthermore, we didn't finish all the frontend pages in time to test them properly for 3rd iteration, so we are also moving dynamic design and translations to 4th iteration.
