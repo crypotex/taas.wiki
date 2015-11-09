@@ -26,6 +26,7 @@
 * User can sort his upcoming and past reservations by month and year or by field. 
 * User can delete his upcoming reservations.
 * User can modify his upcoming reservations.
+* User can view his account balance page.
 
 **Known bugs:**
 
