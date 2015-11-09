@@ -1,5 +1,7 @@
 During our project development, we test major part of the functionality, which we implement. Currently we have 2 types of tests implemented:
 
+***
+
 ### Django tests
 
 We use these tests mostly for the back end. These tests are more powerful than unit tests, because they can interact with application as a user, test HTTP requests and responses. Example of Django test, which is testing that user can login, go to the user account modification page and update his first name:
@@ -20,6 +22,8 @@ def test_logged_in_user_can_update_his_first_name(self):
     self.assertEqual(user.first_name, 'Test')
 ```
 
+***
+
 ### Selenium tests
 
 These tests we user mostly for testing our front end. They test that buttons are clickable, pages can be loaded, text can be submitted. For example, here we test that user can register with valid registration data:
@@ -35,5 +39,7 @@ These tests we user mostly for testing our front end. They test that buttons are
         self.selenium.find_element_by_xpath(
             '//ul/li[text() = "User has been successfully registered."]')
 ```
+
+***
 
 By the end of the iteration 3 we wrote 100 tests, which run with our Continuous Integration tool.
