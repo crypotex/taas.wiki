@@ -32,3 +32,5 @@
 
 1. After making reservations, logging out and back in again, does not remove unpaid reservations.  
 2. Does not show errors on form.html page, i.e. the page where user has to enter his e-mail to get instructions for resetting password.  
+3. Terms and Conditions checkbox broke the registration in a way that the Submit button is not enabled. 
+4. Calendar.js gives errors on registration page and login page because getExpireDate() doesn't have access to the server. 
