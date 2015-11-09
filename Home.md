@@ -33,8 +33,8 @@ We have some modifications on [**functional requirements**](https://github.com/c
 ***
 
 #### Iteration 3
-+ [Build process]()
-+ [Automated tests]()
++ [Build process](https://github.com/crypotex/taas/wiki/Build-process-and-deployment)
++ [Automated tests](https://github.com/crypotex/taas/wiki/Application-tests)
 + [Continous Integration](https://github.com/crypotex/taas/wiki/Continuous-Integration)
 + [Functional requirements](https://github.com/crypotex/taas/wiki/Functional-requirements)
 + [Non functional requirements](https://github.com/crypotex/taas/wiki/Non-functional-requirements)
