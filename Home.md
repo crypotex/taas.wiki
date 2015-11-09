@@ -39,11 +39,11 @@ We have some modifications on [**functional requirements**](https://github.com/c
 + [Functional requirements](https://github.com/crypotex/taas/wiki/Functional-requirements)
 + [Non functional requirements](https://github.com/crypotex/taas/wiki/Non-functional-requirements)
 + [Detailed requirements](https://github.com/crypotex/taas/wiki/Detailed-requirements)
-+ [Scope](https://github.com/crypotex/taas/wiki/Scope)
++ [Scope](https://github.com/crypotex/taas/wiki/Scope#modifications)
 + [Release notes](https://github.com/crypotex/taas/wiki/_Release-notes#release-notes-for-iteration-3)
 + [Meetings with the client](https://github.com/crypotex/taas/wiki/Meetings-with-the-client#fourth-meeting)
 
-We have some modifications on [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements) page.
+We have some modifications on [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements) and [**scope**](https://github.com/crypotex/taas/wiki/Scope#modifications) pages.
 
 ***
 
