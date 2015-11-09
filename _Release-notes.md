@@ -27,6 +27,7 @@
 * User can delete his upcoming reservations.
 * User can modify his upcoming reservations.
 * User can view his account balance page.
+* User can pay wit account balance without banklink.
 
 **Known bugs:**
 
