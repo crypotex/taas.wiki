@@ -39,15 +39,18 @@
 A lot of communication between our team and client occurs via email. When we have a question, we send an email and they answer via email. Question examples: 1) Are the functional requirements complete? 2) Where to host the application? 
 
 ***
+
 #### Side meeting
 
-**Time and duration:** 22-10-2015 for 1 hour
+**Time and duration:** 22nd of October for one hour
 
 **Attendees:**
 + **Client(s):** Tambet Matiisen
 + **Team:** Andre Tättar
 
 **Topics discussed:** We discussed the gate logic and raspberry pi setup.
+
+***
 
 #### Fourth meeting
 
