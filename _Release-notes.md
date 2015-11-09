@@ -27,4 +27,4 @@
 * User can delete his upcoming reservations.
 * User can modify his upcoming reservations.
 
-**Known bugs:** 
+**Known bugs:** 1) After making reservations, logging out and back in again, does not remove unpaid reservations.
