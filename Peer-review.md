@@ -109,8 +109,28 @@ Pull the code from the source code repository, build it and analyze the source c
 
          In `addTable()` method `btn.onclick` does not end with semi-colon and also the same problem as the one above with `success` using respone. 
 
-   * **PHP comments**
-    
+   * **PHP comments**  
+    The only php code fault we found is the following one: the `die` part is unreachable code and you don’t need anything after the return. 
+   ```
+   public function post() {
+      // Getting all post data
+      if(Request::ajax()) {
+         $data = Input::all();
+         return view('inventory.ajax_request');
+         die;
+      }
+   }
+   ```
+
+   Also one thing to add might be the else branch for error handling or the exit outside the `if` in the above example. If a request is not ajax, then it should die. 
+
+   We also saw in the nonfunctional requirements the following requirement:
+   ```
+   2-level access to data. 
+   Authenticated users answers cannot be tied to their data. 
+   Every password is hashed and salted in the database.
+   ```
+   Password encryption is good, but if you truly want to make it so that the user data (questions, answers) cannot be tied to users you need to implement SSL encryption (HTTPS instead of HTTP). Otherwise people can just intercept packages that other users are doing with the application. 
 
 ***
 
