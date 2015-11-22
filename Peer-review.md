@@ -19,12 +19,33 @@ Pull the code from the source code repository, build it and analyze the source c
 
    We were unable to create a new scenario. As we later found out, the problem was caused by a JavaScript file. The page was trying to import `<script src="/js/scenario.js"></script>` but actually `<script src="/js/scenariojs.js"></script>` was needed. After modifying the script name we were able to add inventories and create a new scenario. However, after clicking "Add" we saw some kind of RouteError page, but the scenario was added after all.  
 
-   When creating a new inventory we were unable to delete a question after adding it, no matter what type of question. On the same page when clicking on "Show questions" siis lisab iga korraga uuesti lõppu need küsimused (lisaks pole need minu tehtud küsimused) (see tuleb creatingquestions.js failist, kus nupu (.send-btn) vajutamisel lisab iga kord uuesti selle `<div>`’i küsimustega, tegelt peaks vaatama, kas selline `<div>` on olemas ja kui on, siis ei lisa uuesti või näiteks kaotab ära küsimused sealt. When clicking on "Add" button, then "“NotFoundHttpException in RouteCollection.php" error is showed but the inventory is created. It is possible to create an inventory with blank input fields which is not quite reasonable. When trying to create an inventory without questions an alert comes up saying there is no Internet connection, should be a better error message.  
+   When creating a new inventory we were unable to delete a question after adding it, no matter what type of question. On the same page when clicking on "Show questions" siis lisab iga korraga uuesti lõppu need küsimused (lisaks pole need minu tehtud küsimused) (see tuleb creatingquestions.js failist, kus nupu (.send-btn) vajutamisel lisab iga kord uuesti selle `<div>`’i küsimustega, tegelt peaks vaatama, kas selline `<div>` on olemas ja kui on, siis ei lisa uuesti või näiteks kaotab ära küsimused sealt. When clicking on "Add" button, then "NotFoundHttpException in RouteCollection.php" error is showed but the inventory is created. It is possible to create an inventory with blank input fields which is not quite reasonable. When trying to create an inventory without questions an alert comes up saying there is no Internet connection, should be a better error message.  
    kui inventory’s lisad uue küsimuse (võtsin multiple choice), siis võiks seal text fieldid kursor vilkuma hakata vms, sest muidu ei saa aru, kas ma juba võin kirjutada või ei. Lisaks kui ma selle küsimuse lisan, siis ta ei lase seda ära kustutada
 
 inventory kustutamisel ei küsi jällegi confirmationit
 kui kasutajat kustutada, siis võiks küsida mingit confirmationit, et kas sa oled kindel.
 
+**Code**  
+   * **HTML validation**  
+   On the front page there is somehow `<body>` tag inside another `<body>` tag. There can be only one `<body>` tag in HTML.  
+   
+   On login page `<button class="btn btn-default"type="submit">Login</button>` is missing a space between `class` and `type` attributes. `<input type="checkbox" class="form-control2" name="remember"> Remember Me</input>` does not need the `</input>` tag. It is also possible to add a `value="Remember me"` attribute.  
+
+   On intro page the page source somehow shows that there are scripts before `<!DOCTYPE html>` which is not a good practice. Also, it seems that those scripts are the same as in `creatingquestions.js`, so it would be easier to import that file. `<div class="container">` is missing the closing `</div>`.  
+
+
+   On samples page all buttons have "The element button must not appear as a descendant of the a element." error. When editing a sample there is such code as 
+   ```
+   <label for="available_from">Available from:</label>
+   <input name="available_form" type="date" value="2015-11-13">
+   ```
+   The second line should probably have `name="available_from"` and also an id added `id="available_from"` like the `id=available_until`. Otherwise there is "The for attribute of the label element must refer to a non-hidden form control." error.  
+
+   On scenarios page all buttons have "The element button must not appear as a descendant of the a element." error. The page source is showing again some scripts before `<!DOCTYPE html>`. `<div id="output" hidden="true">0</div>` should be `<div id="output" hidden>0</div>` in HTML5.  
+
+   On inventories page all buttons have "The element button must not appear as a descendant of the a element." error. The page source is showing again some scripts before `<!DOCTYPE html>`. The form is missing the closing `</form>` tag, probably `{!! Form::close() !!}` is missing from template.  
+
+    On user profiles page all buttons have "The element button must not appear as a descendant of the a element." error.
 
 ***
 
