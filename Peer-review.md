@@ -47,6 +47,49 @@ kui kasutajat kustutada, siis võiks küsida mingit confirmationit, et kas sa ol
 
     On user profiles page all buttons have "The element button must not appear as a descendant of the a element." error.
 
+   * **JavaScript comments**  
+       * **creatingquestions.js**  
+          There is two `$(document).ready()`, everything could be written into one.
+
+          It is better to use for-loop in `addMultiple()` method to create cells. There are also duplicates of `btnclassName` and `btn.value`.
+
+          It is better to use for-loop in `add3D()` and `addTextField()` methods to create cells.
+
+          In `addMultpile()`, `add3D()` and `addTextField()`methods `btn.onclick` does not end with semi-colon.
+          
+          Here `success` does not use response, so there is no need for that.
+          ```javascript
+            $.ajax({
+               url: 'ajax_submit.php',
+               type: "post",
+               data: {'text':document.getElementById("text").value,
+                      'description':document.getElementById("description").value,
+                      'language':document.getElementById("language").value,
+                      'array':array,
+                      '_token': $('input[name=_token]').val()
+               },
+               success: function (response) {
+                   window.location='{{ url("admin/menu/inventories") }}';
+               },      
+               error: function(){
+                   alert("Puudub internetiühendus");
+               }
+            });
+           ```
+     
+         In `populate()` method in else-if part the variable `j` in for-loop is not defined (no `var j`). Variable `newdiv`is defined twice.  
+     
+         In `addMultiple()` method there is unused variable `var t`.
+
+         Method `hideShow()` is not used anywhere.  
+
+         `var idcounter` is unused.
+
+populate() meetodis on defineeritud muutujad required ja inventory, mida ei kasutata
+.submit klikkimise meetodis on defineeritud muutuja valikud, mida ei kasutata
+meetodis addMultiple(), add3D() ja addTextField() on defineeritud muutuja current, mida ei kasutata
+meetodis addMultiple() on defineeritud muutujad ans ja t, mida ei kasutata
+
 ***
 
 ### Installation test
