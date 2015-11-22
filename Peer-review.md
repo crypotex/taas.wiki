@@ -1,6 +1,6 @@
 ## Peer review: Flow Time
 
-Our team (Reservation system for dog agility training ground) chose to review Flow Time.
+Our team (Reservation system for dog agility training ground) chose to review Flow Time. We got a .zip from the Flow Time team with the version of their project to review.
 
 ***
 
