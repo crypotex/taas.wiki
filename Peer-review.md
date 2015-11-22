@@ -143,3 +143,5 @@ We followed the [guide](https://github.com/JHorm/FlowTime/wiki/Build-process-and
 ### Acceptance test 
 
 Taking requirements into account, go through the functionality of the application and verify whether it corresponds to the requirements. Make sure what features are supposed to work in the version you are conducting tests upon, you might need to communicate with the reviewed team for this.
+
+Everything seems to be working according to the release notes of iteration 2 and iteration 3. Nevertheless we found two faults. We couldn't seem to access the researcher view and when we archived a sample, it wasn't understandable where the archived sample now was. 
