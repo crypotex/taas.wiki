@@ -47,6 +47,12 @@ We have some modifications on [**functional requirements**](https://github.com/c
 
 ***
 
+#### Peer review
+
+* [Review of Flow Time](https://github.com/crypotex/taas/wiki/Peer-review)
+
+***
+
 #### Iteration 4
 
 ***
