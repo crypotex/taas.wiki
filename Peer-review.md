@@ -49,13 +49,13 @@ Pull the code from the source code repository, build it and analyze the source c
        * **creatingquestions.js**  
           There is two `$(document).ready()`, everything could be written into one.
 
-          It is better to use for-loop in `addMultiple()` method to create cells. There are also duplicates of `btnclassName` and `btn.value`. Variables `var ans` and `var t` are unused.
+          It is better to use for-loop in `addMultiple()` method to create cells. There are also duplicates of `btn.className` and `btn.value`. Variables `var ans` and `var t` are unused.
 
           It is better to use for-loop in `add3D()` and `addTextField()` methods to create cells.
 
-          In `addMultpile()`, `add3D()` and `addTextField()`methods `btn.onclick` does not end with semi-colon. In those methods variable `var current` is unused.
+          In `addMultiple()`, `add3D()` and `addTextField()`methods `btn.onclick` does not end with semi-colon. In those methods variable `var current` is unused.
           
-          Here `success` does not use response, so there is no need for that.
+          Here `success` does not use response, so there is no need for that. It is in `$(document).ready()` method where `$('.submit').click()` is called.
           ```javascript
             $.ajax({
                url: 'ajax_submit.php',
@@ -76,12 +76,41 @@ Pull the code from the source code repository, build it and analyze the source c
            ```
      
          In `populate()` method in else-if part the variable `j` in for-loop is not defined (no `var j`). Variable `newdiv`is defined twice. `var required` and `var inventory` are unused.
-
+         
          Method `hideShow()` is not used anywhere.  
 
          `var idcounter` is unused.
 
          In `$('.submit').click` method there is unused variable `var valikud`, its name is also in Estonian.
+
+       * **scenariojs.js**  
+         It is better to use for-loop in `addTable()` method to create cells.
+
+         Here `success` does not use response, so there is no need for that. It is in `$(document).ready()` method where `$('.submit').click()` is called.
+          ```javascript
+            $.ajax({
+            url: 'ajax_submit.php',
+            type: "post",
+            data: {
+                'name': document.getElementById("name").value,
+                'description': document.getElementById("description").value,
+                'language': document.getElementById("language").value,
+                'array': array,
+                '_token': $('input[name=_token]').val()
+            },
+            success: function () {
+                window.location = '{{ url("admin/menu/scenario") }}';
+            },
+            error: function () {
+                alert("Error: database");
+            }
+           });
+           ```
+
+         In `addTable()` method `btn.onclick` does not end with semi-colon and also the same problem as the one above with `success` using respone. 
+
+   * **PHP comments**
+    
 
 ***
 
