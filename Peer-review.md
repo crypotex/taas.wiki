@@ -21,7 +21,7 @@ Pull the code from the source code repository, build it and analyze the source c
 
    When creating a new inventory we were unable to delete a question after adding it, no matter what type of question. On the same page when clicking on "Show questions", then it shows the questions (hardcoded at the moment) and every time when clicking on "Show questions", it adds the same questions to the end of the last list. After inspecting the code it seems this fault originates from a file named creatingquestions.js where clicking on .send-btn adds a new div after the last div. When clicking on "Add" button, then "NotFoundHttpException in RouteCollection.php" error is showed but the inventory is created. It is possible to create an inventory with blank input fields which is not quite reasonable. When trying to create an inventory without questions an alert comes up saying there is no Internet connection, should be a better error message. Also when you add a new question (for example a multiple choice one) to the inventory, in the text field where you can enter the question the cursor should start blinking to indicate that the user can now enter text in the field. 
 
-When the user wants to delete an inventory, it would be nice if a confirmation dialog was displayed. The confirmation dialog is also not displayed when deleting a user. 
+   When the user wants to delete an inventory, it would be nice if a confirmation dialog was displayed. The confirmation dialog is also not displayed when deleting a user. It's a nice addition. 
 
 **Code**  
    * **HTML validation**  
