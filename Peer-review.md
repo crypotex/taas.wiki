@@ -51,11 +51,11 @@ kui kasutajat kustutada, siis võiks küsida mingit confirmationit, et kas sa ol
        * **creatingquestions.js**  
           There is two `$(document).ready()`, everything could be written into one.
 
-          It is better to use for-loop in `addMultiple()` method to create cells. There are also duplicates of `btnclassName` and `btn.value`.
+          It is better to use for-loop in `addMultiple()` method to create cells. There are also duplicates of `btnclassName` and `btn.value`. Variables `var ans` and `var t` are unused.
 
           It is better to use for-loop in `add3D()` and `addTextField()` methods to create cells.
 
-          In `addMultpile()`, `add3D()` and `addTextField()`methods `btn.onclick` does not end with semi-colon.
+          In `addMultpile()`, `add3D()` and `addTextField()`methods `btn.onclick` does not end with semi-colon. In those methods variable `var current` is unused.
           
           Here `success` does not use response, so there is no need for that.
           ```javascript
@@ -77,18 +77,13 @@ kui kasutajat kustutada, siis võiks küsida mingit confirmationit, et kas sa ol
             });
            ```
      
-         In `populate()` method in else-if part the variable `j` in for-loop is not defined (no `var j`). Variable `newdiv`is defined twice.  
-     
-         In `addMultiple()` method there is unused variable `var t`.
+         In `populate()` method in else-if part the variable `j` in for-loop is not defined (no `var j`). Variable `newdiv`is defined twice. `var required` and `var inventory` are unused.
 
          Method `hideShow()` is not used anywhere.  
 
          `var idcounter` is unused.
 
-populate() meetodis on defineeritud muutujad required ja inventory, mida ei kasutata
-.submit klikkimise meetodis on defineeritud muutuja valikud, mida ei kasutata
-meetodis addMultiple(), add3D() ja addTextField() on defineeritud muutuja current, mida ei kasutata
-meetodis addMultiple() on defineeritud muutujad ans ja t, mida ei kasutata
+         In `$('.submit').click` method there is unused variable `var valikud`, its name is also in Estonian.
 
 ***
 
