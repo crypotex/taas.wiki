@@ -12,7 +12,7 @@ Pull the code from the source code repository, build it and analyze the source c
 
 ### Installation test
 
-From the source code, get the application up and running in your environment. Describe the problems you faced and propose solutions to ease the installation.
+We followed the [guide](https://github.com/JHorm/FlowTime/wiki/Build-process-and-deployment#setup-process-locally) to run the site locally and did not face any problems on Windows. However, on Ubuntu `composer install` showed an error: `"Your requirements could not be resolved to an installable set of packages."`. When running `php artisan serve` it showed the front page but it was not possible to register or login. 
 
 ***
 
