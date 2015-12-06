@@ -41,8 +41,6 @@ Non-functional requirements modifications can be found [**here**](https://github
  + All user connections to TAAS should use SSL.
  + Users should access functionality and data only according to their roles.
  + If gate synchronization with server fails more than for 2 hours, gate will let in everyone with magnetic button or by pin.
-
-#### Security
  + If gate synchronization with server fails more than for 24 hours, gate will let in everyone with magnetic button or by pin.
 
 ***
@@ -52,3 +50,4 @@ Non-functional requirements modifications can be found [**here**](https://github
  + TAAS database should be ~~SQLite~~ MySQL. _We decided to use MySQL, because it is more reliable._
  + TAAS should support and use SSL and HTTPS protocols. _Customer had some issues with providing SSL certificate to us. This will be implemented in near future._
  + All user connections to TAAS should use SSL. _Same as in above._
+ + ~~If gate synchronization with server fails more than for 24 hours, gate will let in everyone with magnetic button or by pin.~~ _Admin user will be notified by the email that gate cannot synchronize with server, but the gate system will continue working in the same order._
