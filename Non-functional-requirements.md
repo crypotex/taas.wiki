@@ -53,4 +53,4 @@ Requirements marked with * are modified. Their modifications you can see at the 
  + All user connections to TAAS should use SSL. _Same as in above._
  + ~~If gate synchronization with server fails more than for 24 hours, gate will let in everyone with magnetic    button or by pin.~~ _Admin user will be notified by the email that gate cannot synchronize with server, but the gate system will continue working in the same order._
 
-+ ~~Gate system and service shall be able to synchronize every 10 minutes.~~ _We decided to use more reliable MySQL replication which synchronize with database every time when it is updated.
++ ~~Gate system and service shall be able to synchronize every 10 minutes.~~ _We decided to use more reliable MySQL replication which synchronize with database every time when it is updated._
