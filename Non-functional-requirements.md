@@ -1,6 +1,6 @@
 ### System's non-functional requirements
 
-Non-functional requirements modifications can be found [**here**](https://github.com/crypotex/taas/wiki/Non-functional-requirements#non-functional-requirements-modifications).
+Non-functional requirements modifications are written in _italic_ under the requirement that was modified.
 
 #### Architecture
   + TAAS architecture where possible should use open-source components.
