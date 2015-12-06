@@ -43,3 +43,8 @@ These tests we user mostly for testing our front end. They test that buttons are
 ***
 
 By the end of the iteration 3 we wrote 100 tests, which run with our Continuous Integration tool.
+By the end of the iteration 4 we wrote 104 tests, which run with our Continuous Integration tool.
+
+### Run tests locally
+
+To run tests locally follow steps on our [Tartu Agility Arenguselts](http://taas.readthedocs.org/en/latest/developer/guide.html) documentation web page.
