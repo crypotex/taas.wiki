@@ -65,8 +65,8 @@ We have some modifications on [**functional requirements**](https://github.com/c
 + [Release notes](https://github.com/crypotex/taas/wiki/_Release-notes#release-notes-for-iteration-4)
 + [Meetings with the client](https://github.com/crypotex/taas/wiki/Meetings-with-the-client#fourth-meeting)
 
-We have some modifications on [**automated tests**](https://github.com/crypotex/taas/wiki/Application-tests), 
-[**build process**](https://github.com/crypotex/taas/wiki/Build-process-and-deployment), [**continous integration**](https://github.com/crypotex/taas/wiki/Continuous-Integration) and [**non functional requirements**](https://github.com/crypotex/taas/wiki/Non-functional-requirements) pages.
+We have some modifications on [**automated tests**](https://github.com/crypotex/taas/wiki/Application-tests#run-tests-locally), 
+[**build process**](https://github.com/crypotex/taas/wiki/Build-process-and-deployment#deploy-application-locally), [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements) and [**non functional requirements**](https://github.com/crypotex/taas/wiki/Non-functional-requirements#systems-non-functional-requirements) pages.
 ***
 
 #### Authors
