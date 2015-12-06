@@ -1,6 +1,6 @@
 ## Deploy application locally
 
-In order to build, deploy and test application locally follow [taas](http://taas.readthedocs.org/en/latest/developer/guide.html) documentation web page
+In order to build, deploy and test application locally follow [taas](http://taas.readthedocs.org/en/latest/developer/guide.html) documentation web page.
 
 ## Deploy application on server
 
