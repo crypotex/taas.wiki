@@ -1,5 +1,7 @@
 # Code review
 
+To the reviewers: Thanks for the review, we really appreciate the work you put in and your comments. 
+
 * Code
     * After a thorough analysis we found no issues with the code. The project as a whole is very well structured and the code is excellently written. It was a pleasant surprise to see a large amount of tests covering it.
     * Response: Thanks for the kind comments on code, we really worked hard and your approval means a lot.
