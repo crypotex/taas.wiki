@@ -50,7 +50,7 @@ We have some modifications on [**functional requirements**](https://github.com/c
 #### Peer review
 
 * [Review of Flow Time](https://github.com/crypotex/taas/wiki/Peer-review)
-* [Response to the review by IT­süsteem laste elude muutmiseks] ()
+* [Response to the review by IT­süsteem laste elude muutmiseks](https://github.com/crypotex/taas/wiki/Response-to-the-review-by-IT%C2%ADs%C3%BCsteem-laste-elude-muutmiseks)
 
 ***
 
