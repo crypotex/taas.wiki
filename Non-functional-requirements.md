@@ -48,4 +48,7 @@ Non-functional requirements modifications can be found [**here**](https://github
 ***
 
 #### Non-functional requirements modifications
- + TAAS front end logic should be written with JavaScript and jQuery.
+ + TAAS front end logic should be written with ~~AngularJS~~ JavaScript and jQuery. _We figured out that AngularJS is too heavy for our project and as we do not use REST backend there is no need to use it._
+ + TAAS database should be ~~SQLite~~ MySQL. _We decided to use MySQL, because it is more reliable._
+ + TAAS should support and use SSL and HTTPS protocols. _Customer had some issues with providing SSL certificate to us. This will be implemented in near future._
+ + All user connections to TAAS should use SSL. _Same as in above._
