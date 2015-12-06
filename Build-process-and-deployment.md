@@ -1,8 +1,8 @@
-## Local deployment
+## Deploy application locally
 
 In order to build, deploy and test application locally follow [taas](http://taas.readthedocs.org/en/latest/developer/guide.html) documentation web page
 
-## Deployment on the server
+## Deploy application on server
 
 In order to build our application, we wrote Bash script, which is responsible for doing all the modification steps. It completes following tasks:
 - Updates source code from the git repository. Currently branch is develop, because our server is in develop mode.
