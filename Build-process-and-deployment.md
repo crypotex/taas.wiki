@@ -17,6 +17,8 @@ Our test server is located on the following address:
 
 This is the script, which we use:
 ```
+#!/bin/bash
+# -*- coding: utf-8; indent-tabs-mode: nil; tab-width: 4; -*-
 set -e
 
 HOME_DIR="/home/deployer"
@@ -44,14 +46,20 @@ fi
 echo "[+] Changing working directory to $PROJECT_DIR..." && echo
 cd "$PROJECT_DIR"
 
-echo "[+] Checking out develop branch..." && echo
-git checkout develop > /dev/null
+echo "[+] Checking out master branch..." && echo
+git checkout master > /dev/null
 
-echo "[+] Pulling updates for the develop branch..." && echo
-git pull origin develop > /dev/null
+echo "[+] Pulling updates for the master branch..." && echo
+git pull origin master > /dev/null
 
 echo "[+] Removing .pyc files..." && echo
 find . -name "*.pyc" -exec rm -rf {} \;
+
+echo "[+] Installing project dependencies..." && echo
+$ENV_DIR/bin/python /home/deployer/taas/setup.py install > /dev/null
+
+echo "[+] Compiling translation files..." && echo
+$ENV_DIR/bin/python /home/deployer/taas/manage.py compilemessages > /dev/null
 
 echo "[+] Applying database migrations..." && echo
 $ENV_DIR/bin/python /home/deployer/taas/manage.py migrate --noinput > /dev/null
@@ -64,4 +72,7 @@ sudo service nginx restart > /dev/null
 
 echo "[+] Restarting uWSGI service..." && echo
 sudo service uwsgi restart > /dev/null
+
+echo "[+] Restarting Celery supervisor..." && echo
+sudo supervisorctl restart taas-celery > /dev/null
 ```
