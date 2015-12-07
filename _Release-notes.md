@@ -45,5 +45,7 @@ We fixed all the known bugs from the past iteration.
 * User gets a gate PIN after activation.
 * User can delete a reservation on the payment page.
 * User can access the help page.
-* 
+* Some design changes.
+* Admin sees user ID instead of reservation ID on the reservation on homepage.
+*
 
