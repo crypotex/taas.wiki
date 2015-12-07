@@ -27,7 +27,7 @@
 * User can delete his upcoming reservations.
 * User can modify his upcoming reservations.
 * User can view his account balance page.
-* User can pay wit account balance without banklink.
+* User can pay with account balance without banklink.
 
 **Known bugs:**
 
@@ -35,3 +35,15 @@
 2. Does not show errors on form.html page, i.e. the page where user has to enter his e-mail to get instructions for resetting password.  
 3. Terms and Conditions checkbox broke the registration in a way that the Submit button is not enabled. 
 4. Calendar.js gives errors on registration page and login page because getExpireDate() doesn't have access to the server. 
+
+## Release notes for iteration 4:
+We fixed all the known bugs from the past iteration.
+
+* User can change language of the page.
+* User can pay for the reservation with bank link.
+* User can add money to account balance with bank link.
+* User gets a gate PIN after activation.
+* User can delete a reservation on the payment page.
+* User can access the help page.
+* 
+
