@@ -28,7 +28,8 @@ Non-functional requirements modifications are written in _italic_ under the requ
   + TAAS should conform to Level AA of Web Content Accessibility Guidelines (WCAG) 2.0.
 
 #### Performance
- + TAAS should handle up to 100 users working simultaneously.
+ + TAAS should handle up to ~~100~~ users working simultaneously.
+   + We changed it to 50, because we can test it for free up to 50 users.
  + TAAS should load page not longer than with 3 seconds.
  + TAAS downtime should be not more than 30 minutes per week.
  + ~~Gate system and service shall be able to synchronize every 10 minutes.~~ 
