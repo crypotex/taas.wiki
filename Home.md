@@ -61,6 +61,7 @@ We have some modifications on [**functional requirements**](https://github.com/c
 + [Continous Integration](https://github.com/crypotex/taas/wiki/Continuous-Integration)
 + [Functional requirements](https://github.com/crypotex/taas/wiki/Functional-requirements)
 + [Non functional requirements](https://github.com/crypotex/taas/wiki/Non-functional-requirements)
++ [Non functional requirements testing](https://github.com/crypotex/taas/wiki/Non-Functional-Requirements-testing)
 + [Detailed requirements](https://github.com/crypotex/taas/wiki/Detailed-requirements)
 + [Scope](https://github.com/crypotex/taas/wiki/Scope#modifications)
 + [Release notes](https://github.com/crypotex/taas/wiki/_Release-notes#release-notes-for-iteration-4)
