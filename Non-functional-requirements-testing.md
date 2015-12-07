@@ -1,4 +1,4 @@
-# Non-Functional requirements testing
+# Non-functional requirements testing
 
 ## NFRs being tested
 
