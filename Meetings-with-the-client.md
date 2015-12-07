@@ -62,6 +62,8 @@ A lot of communication between our team and client occurs via email. When we hav
 
 **Topics discussed:** We discussed questions relating to how to implement functional requirements. How the design should look like. Showed the client what we have done already and gathered feedback. 
 
+***
+
 #### Fifth meeting
 
 **Time and duration:** 1st of December for two hours
