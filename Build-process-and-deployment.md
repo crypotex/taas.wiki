@@ -13,7 +13,7 @@ In order to build our application, we wrote Bash script, which is responsible fo
 - We use uWSGI socket for HTTP server and Django communication. It is restarted as well.
 
 Our test server is located on the following address:
-`http://46.101.229.73/`
+`http://broneering.taas.ee`
 
 This is the script, which we use:
 ```
