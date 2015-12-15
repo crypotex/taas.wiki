@@ -2,7 +2,7 @@ The team has gone through the project lifecycle and evaluated the progress. You 
 
 Overall we all are content with the progress and result of our project. Implementation of some functionalities had to be postponed because the client did not deliver information on time, e.g. SSL, some new functionalities for admin. There were also some last minute changes and addition. Nevertheless, we were able to make a solution that pleases our client.
 
-We should have considered some functional requirements harder during 1st iteration, like which database we would use, that we would use JS + jQuery instead of AngularJS, where to get SSL and so on. Also, we should have tried to first check gate system condition before doing all the work and then realizing, that it cannot work until one thing that does not depend on us, gets fixed. It caused a massive delay.
+We should have considered some functional requirements harder during 1st iteration, like which database we would use, that we would use JS + jQuery instead of AngularJS, where to get SSL certificate and so on. Also, we should have tried to first check gate system condition before doing all the work and then realizing, that it cannot work until one thing that does not depend on us, gets fixed. It caused a massive delay.
 *** 
 
 ### Customer's plans for the future
