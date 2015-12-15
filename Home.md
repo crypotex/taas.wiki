@@ -71,6 +71,10 @@ We have some modifications on [**automated tests**](https://github.com/crypotex/
 [**build process**](https://github.com/crypotex/taas/wiki/Build-process-and-deployment#deploy-application-locally), [**functional requirements**](https://github.com/crypotex/taas/wiki/Functional-requirements#modifications-in-functional-requirements) and [**non functional requirements**](https://github.com/crypotex/taas/wiki/Non-functional-requirements#systems-non-functional-requirements) pages.
 ***
 
+#### Project summary
+[**Summary**](https://github.com/crypotex/taas/wiki/Project-summary)
+
+
 #### Authors
 + Annika Laumets
 + Viktoria Plemakova
