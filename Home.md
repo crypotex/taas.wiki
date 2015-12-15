@@ -75,6 +75,8 @@ We have some modifications on [**automated tests**](https://github.com/crypotex/
 [**Summary**](https://github.com/crypotex/taas/wiki/Project-summary)
 
 
+***
+
 #### Authors
 + Annika Laumets
 + Viktoria Plemakova
