@@ -75,6 +75,9 @@ We have some modifications on [**automated tests**](https://github.com/crypotex/
 + [Summary](https://github.com/crypotex/taas/wiki/Project-summary)
 
 
+#### Poster for Student Competition
++ [Poster]()
+
 ***
 
 #### Authors
