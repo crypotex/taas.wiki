@@ -76,7 +76,7 @@ We have some modifications on [**automated tests**](https://github.com/crypotex/
 
 
 #### Poster for Student Competition
-+ [Poster]()
++ [Poster](https://github.com/crypotex/taas/blob/develop/taas/static/img/poster2.pdf)
 
 ***
 
